@@ -11,8 +11,9 @@ Here is a visual comparison of various embedding models based on their benchmark
 | **Qwen3 4B** | 65% | 69% | 80% | Apache-2.0 | **71.3%** |
 | **Jina v5 Text Small 677M** | 65% | 64% | 78% | CC-BY-NC-4.0 | **69.0%** |
 | **Jina v5 Text Nano 239M** | 64% | 63% | 78% | CC-BY-NC-4.0 | **68.3%** |
-| **Qwen3 0.6B** | 61% | 64% | 76% | Apache-2.0 | **67.0%** |
 | **Harrier-OSS-v1 270M** | 62% | 66% | 75% | MIT | **67.7%** |
+| **Qwen3 0.6B** | 61% | 64% | 76% | Apache-2.0 | **67.0%** |
+| **EmbeddingGemma 300M** | 63% | 62% | 75% | Gemma | **66.7%** |
 | **Granite Embedding 311M M R2** | 62% | 65% | 69% | Apache-2.0 | **65.3%** |
 | **BGE M3** | 62% | 54% | 74% | MIT | **63.3%** |
 | **Granite Embedding 97M M R2** | 59% | 60% | 65% | Apache-2.0 | **61.3%** |
