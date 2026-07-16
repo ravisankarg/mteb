@@ -1,0 +1,53 @@
+{
+  "dataset_revision": "f1b4d7e7d58992005012c43c9dd2cc7436a1e378",
+  "task_name": "HALClusteringS2S.v2",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.306264,
+            0.314699,
+            0.284977,
+            0.302806,
+            0.284815,
+            0.309497,
+            0.301843,
+            0.298398,
+            0.287416,
+            0.31826
+          ]
+        },
+        "v_measure": 0.300898,
+        "v_measure_std": 0.011399,
+        "ami_scores": {
+          "Level 0": [
+            0.305043,
+            0.313472,
+            0.283721,
+            0.301572,
+            0.283565,
+            0.308284,
+            0.30062,
+            0.297167,
+            0.28615,
+            0.317053
+          ]
+        },
+        "ami": 0.299665,
+        "ami_std": 0.011415,
+        "main_score": 0.300898,
+        "hf_subset": "default",
+        "languages": [
+          "fra-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 29.77826189994812,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_revision": "4b012f4818da8625de8e2e90526db1570e7ed2c7",
+  "task_name": "CLSClusteringP2P.v2",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.582466,
+            0.605771,
+            0.581609,
+            0.596906,
+            0.628437,
+            0.621682,
+            0.576853,
+            0.603489,
+            0.588466,
+            0.574946
+          ]
+        },
+        "v_measure": 0.596062,
+        "v_measure_std": 0.017666,
+        "ami_scores": {
+          "Level 0": [
+            0.581617,
+            0.604961,
+            0.580741,
+            0.596053,
+            0.627638,
+            0.620852,
+            0.575989,
+            0.602638,
+            0.587629,
+            0.574074
+          ]
+        },
+        "ami": 0.595219,
+        "ami_std": 0.017685,
+        "main_score": 0.596062,
+        "hf_subset": "default",
+        "languages": [
+          "cmn-Hans"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 57.93615174293518,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

@@ -1,0 +1,95 @@
+{
+  "dataset_revision": "f8dbf10ec231cc25e9f63454d5cd2d90af95e5f8",
+  "task_name": "SwednClusteringP2P",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "summaries": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.510837,
+            0.493866,
+            0.454204,
+            0.441844,
+            0.434976,
+            0.651301,
+            0.447908,
+            0.447392,
+            0.523182,
+            0.488607
+          ]
+        },
+        "v_measure": 0.489412,
+        "v_measure_std": 0.061467,
+        "ami_scores": {
+          "Level 0": [
+            0.510726,
+            0.493754,
+            0.454084,
+            0.441721,
+            0.434851,
+            0.65122,
+            0.447788,
+            0.44727,
+            0.523074,
+            0.488493
+          ]
+        },
+        "ami": 0.489298,
+        "ami_std": 0.061479,
+        "main_score": 0.489412,
+        "hf_subset": "default",
+        "languages": [
+          "swe-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ],
+    "articles": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.579013,
+            0.568338,
+            0.565643,
+            0.470573,
+            0.456566,
+            0.552973,
+            0.583052,
+            0.571691,
+            0.463558,
+            0.564558
+          ]
+        },
+        "v_measure": 0.537597,
+        "v_measure_std": 0.049172,
+        "ami_scores": {
+          "Level 0": [
+            0.578917,
+            0.56824,
+            0.565546,
+            0.470457,
+            0.456446,
+            0.552872,
+            0.582957,
+            0.571595,
+            0.463439,
+            0.56446
+          ]
+        },
+        "ami": 0.537493,
+        "ami_std": 0.049181,
+        "main_score": 0.537597,
+        "hf_subset": "default",
+        "languages": [
+          "swe-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 171.0290174484253,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

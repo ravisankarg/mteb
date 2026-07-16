@@ -1,0 +1,592 @@
+{
+  "captured_at_utc": "2026-07-16T09:50:06+00:00",
+  "status": "running",
+  "model": "microsoft/harrier-oss-v1-0.6b",
+  "benchmark": "MTEB(Multilingual, v2)",
+  "task_types": [
+    "Classification",
+    "Clustering",
+    "Reranking",
+    "Retrieval",
+    "STS"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "benchmark_task_count": 131,
+  "selected_task_count": 99,
+  "completed_task_count": 73,
+  "scored_task_count": 59,
+  "overall_mean_main_score": 0.6802159619730421,
+  "batch_size": 1,
+  "max_seq_length": 512,
+  "device": "cuda",
+  "gpu": {
+    "device": "cuda",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "device_index": 0,
+    "device_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "free_mib": 3651.9,
+    "total_mib": 3770.2
+  },
+  "embedding_dimension": 1024,
+  "model_parameters": 596042752,
+  "model_revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+  "categories": {
+    "Classification": {
+      "total": 43,
+      "completed": 43,
+      "scored": 33,
+      "mean_main_score": 0.7441296891758494,
+      "best_main_score": 0.989453
+    },
+    "Clustering": {
+      "total": 16,
+      "completed": 16,
+      "scored": 15,
+      "mean_main_score": 0.5406640184856176,
+      "best_main_score": 0.939103
+    },
+    "Reranking": {
+      "total": 6,
+      "completed": 0,
+      "scored": 0,
+      "mean_main_score": null,
+      "best_main_score": null
+    },
+    "Retrieval": {
+      "total": 18,
+      "completed": 14,
+      "scored": 11,
+      "mean_main_score": 0.678772885120199,
+      "best_main_score": 0.94389
+    },
+    "STS": {
+      "total": 16,
+      "completed": 0,
+      "scored": 0,
+      "mean_main_score": null,
+      "best_main_score": null
+    }
+  },
+  "tasks": [
+    {
+      "task": "AfriSentiClassification",
+      "type": "Classification",
+      "score": 0.45311341666666666,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AfriSentiClassification.json",
+      "evaluation_time_seconds": 394.49020552635193
+    },
+    {
+      "task": "AILAStatutes",
+      "type": "Retrieval",
+      "score": 0.40324,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AILAStatutes.json",
+      "evaluation_time_seconds": 6.526744604110718
+    },
+    {
+      "task": "AlloProfClusteringS2S.v2",
+      "type": "Clustering",
+      "score": 0.499876,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AlloProfClusteringS2S.v2.json",
+      "evaluation_time_seconds": 34.03324484825134
+    },
+    {
+      "task": "AmazonCounterfactualClassification",
+      "type": "Classification",
+      "score": 0.92805925,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AmazonCounterfactualClassification.json",
+      "evaluation_time_seconds": 180.24424052238464
+    },
+    {
+      "task": "ArguAna",
+      "type": "Retrieval",
+      "score": 0.65063,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArguAna.json",
+      "evaluation_time_seconds": 350.817759513855
+    },
+    {
+      "task": "ArXivHierarchicalClusteringP2P",
+      "type": "Clustering",
+      "score": 0.631091,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArXivHierarchicalClusteringP2P.json",
+      "evaluation_time_seconds": 8.967823505401611
+    },
+    {
+      "task": "ArXivHierarchicalClusteringS2S",
+      "type": "Clustering",
+      "score": 0.631205,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArXivHierarchicalClusteringS2S.json",
+      "evaluation_time_seconds": 6.014223098754883
+    },
+    {
+      "task": "BelebeleRetrieval",
+      "type": "Retrieval",
+      "score": 0.771113164893617,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BelebeleRetrieval.json",
+      "evaluation_time_seconds": 11094.296217918396
+    },
+    {
+      "task": "BigPatentClustering.v2",
+      "type": "Clustering",
+      "score": 0.36719,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BigPatentClustering.v2.json",
+      "evaluation_time_seconds": 8.479867458343506
+    },
+    {
+      "task": "BiorxivClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.505452,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BiorxivClusteringP2P.v2.json",
+      "evaluation_time_seconds": 113.75826334953308
+    },
+    {
+      "task": "BulgarianStoreReviewSentimentClassfication",
+      "type": "Classification",
+      "score": 0.79011,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BulgarianStoreReviewSentimentClassfication.json",
+      "evaluation_time_seconds": 15.779058694839478
+    },
+    {
+      "task": "CataloniaTweetClassification",
+      "type": "Classification",
+      "score": 0.6846890000000001,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CataloniaTweetClassification.json",
+      "evaluation_time_seconds": 185.58488607406616
+    },
+    {
+      "task": "CLSClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.596062,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CLSClusteringP2P.v2.json",
+      "evaluation_time_seconds": 57.93615174293518
+    },
+    {
+      "task": "CSFDSKMovieReviewSentimentClassification",
+      "type": "Classification",
+      "score": 0.593945,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CSFDSKMovieReviewSentimentClassification.json",
+      "evaluation_time_seconds": 101.86114001274109
+    },
+    {
+      "task": "CyrillicTurkicLangClassification",
+      "type": "Classification",
+      "score": 0.987402,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CyrillicTurkicLangClassification.json",
+      "evaluation_time_seconds": 63.1019024848938
+    },
+    {
+      "task": "CzechProductReviewSentimentClassification",
+      "type": "Classification",
+      "score": 0.704785,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CzechProductReviewSentimentClassification.json",
+      "evaluation_time_seconds": 71.01161432266235
+    },
+    {
+      "task": "DalajClassification",
+      "type": "Classification",
+      "score": 0.503378,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/DalajClassification.json",
+      "evaluation_time_seconds": 23.59722661972046
+    },
+    {
+      "task": "DBpediaClassification",
+      "type": "Classification",
+      "score": 0.989453,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/DBpediaClassification.json",
+      "evaluation_time_seconds": 82.10091948509216
+    },
+    {
+      "task": "EstonianValenceClassification",
+      "type": "Classification",
+      "score": 0.586064,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/EstonianValenceClassification.json",
+      "evaluation_time_seconds": 34.32381010055542
+    },
+    {
+      "task": "FilipinoShopeeReviewsClassification",
+      "type": "Classification",
+      "score": 0.438672,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FilipinoShopeeReviewsClassification.json",
+      "evaluation_time_seconds": 94.467698097229
+    },
+    {
+      "task": "FinancialPhrasebankClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinancialPhrasebankClassification.json",
+      "evaluation_time_seconds": 44.57137441635132
+    },
+    {
+      "task": "GreekLegalCodeClassification",
+      "type": "Classification",
+      "score": 0.574756,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GreekLegalCodeClassification.json",
+      "evaluation_time_seconds": 2032.569123506546
+    },
+    {
+      "task": "GujaratiNewsClassification",
+      "type": "Classification",
+      "score": 0.871017,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GujaratiNewsClassification.json",
+      "evaluation_time_seconds": 32.045501708984375
+    },
+    {
+      "task": "HagridRetrieval",
+      "type": "Retrieval",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/HagridRetrieval.json",
+      "evaluation_time_seconds": 14.033801078796387
+    },
+    {
+      "task": "HALClusteringS2S.v2",
+      "type": "Clustering",
+      "score": 0.300898,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/HALClusteringS2S.v2.json",
+      "evaluation_time_seconds": 29.77826189994812
+    },
+    {
+      "task": "IndicLangClassification",
+      "type": "Classification",
+      "score": 0.984522,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndicLangClassification.json",
+      "evaluation_time_seconds": 874.2772245407104
+    },
+    {
+      "task": "IndonesianIdClickbaitClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndonesianIdClickbaitClassification.json",
+      "evaluation_time_seconds": 41.54520034790039
+    },
+    {
+      "task": "IsiZuluNewsClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IsiZuluNewsClassification.json",
+      "evaluation_time_seconds": 33.27895641326904
+    },
+    {
+      "task": "ItaCaseholdClassification",
+      "type": "Classification",
+      "score": 0.804072,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ItaCaseholdClassification.json",
+      "evaluation_time_seconds": 72.75580096244812
+    },
+    {
+      "task": "KorSarcasmClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/KorSarcasmClassification.json",
+      "evaluation_time_seconds": 40.64134168624878
+    },
+    {
+      "task": "KurdishSentimentClassification",
+      "type": "Classification",
+      "score": 0.878661,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/KurdishSentimentClassification.json",
+      "evaluation_time_seconds": 42.04114055633545
+    },
+    {
+      "task": "LegalBenchCorporateLobbying",
+      "type": "Retrieval",
+      "score": 0.94389,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LegalBenchCorporateLobbying.json",
+      "evaluation_time_seconds": 15.344615459442139
+    },
+    {
+      "task": "LEMBPasskeyRetrieval",
+      "type": "Retrieval",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LEMBPasskeyRetrieval.json",
+      "evaluation_time_seconds": 64.60266828536987
+    },
+    {
+      "task": "MacedonianTweetSentimentClassification",
+      "type": "Classification",
+      "score": 0.666813,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MacedonianTweetSentimentClassification.json",
+      "evaluation_time_seconds": 26.13809370994568
+    },
+    {
+      "task": "MasakhaNEWSClassification",
+      "type": "Classification",
+      "score": 0.8354708125,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MasakhaNEWSClassification.json",
+      "evaluation_time_seconds": 784.1680624485016
+    },
+    {
+      "task": "MasakhaNEWSClusteringS2S",
+      "type": "Clustering",
+      "score": 0.518027625,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MasakhaNEWSClusteringS2S.json",
+      "evaluation_time_seconds": 71.9098334312439
+    },
+    {
+      "task": "MassiveIntentClassification",
+      "type": "Classification",
+      "score": 0.6623666666666667,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MassiveIntentClassification.json",
+      "evaluation_time_seconds": 10631.702560663223
+    },
+    {
+      "task": "MedrxivClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.436536,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MedrxivClusteringP2P.v2.json",
+      "evaluation_time_seconds": 91.13843274116516
+    },
+    {
+      "task": "MLQARetrieval",
+      "type": "Retrieval",
+      "score": 0.6400785714285714,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MLQARetrieval.json",
+      "evaluation_time_seconds": 7857.372741699219
+    },
+    {
+      "task": "MultiHateClassification",
+      "type": "Classification",
+      "score": 0.6493363636363636,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MultiHateClassification.json",
+      "evaluation_time_seconds": 283.3660011291504
+    },
+    {
+      "task": "NepaliNewsClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NepaliNewsClassification.json",
+      "evaluation_time_seconds": 84.09533071517944
+    },
+    {
+      "task": "NordicLangClassification",
+      "type": "Classification",
+      "score": 0.935733,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NordicLangClassification.json",
+      "evaluation_time_seconds": 97.85717749595642
+    },
+    {
+      "task": "NusaParagraphEmotionClassification",
+      "type": "Classification",
+      "score": 0.6765434,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NusaParagraphEmotionClassification.json",
+      "evaluation_time_seconds": 453.27334213256836
+    },
+    {
+      "task": "NusaX-senti",
+      "type": "Classification",
+      "score": 0.6655208333333333,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NusaX-senti.json",
+      "evaluation_time_seconds": 131.71472597122192
+    },
+    {
+      "task": "OdiaNewsClassification",
+      "type": "Classification",
+      "score": 0.953719,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/OdiaNewsClassification.json",
+      "evaluation_time_seconds": 56.42018246650696
+    },
+    {
+      "task": "PAC",
+      "type": "Classification",
+      "score": 0.752853,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PAC.json",
+      "evaluation_time_seconds": 80.72510290145874
+    },
+    {
+      "task": "PlscClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.727215,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PlscClusteringP2P.v2.json",
+      "evaluation_time_seconds": 6.78178071975708
+    },
+    {
+      "task": "PoemSentimentClassification",
+      "type": "Classification",
+      "score": 0.8375,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PoemSentimentClassification.json",
+      "evaluation_time_seconds": 10.115655422210693
+    },
+    {
+      "task": "PolEmo2.0-OUT",
+      "type": "Classification",
+      "score": 0.702429,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PolEmo2.0-OUT.json",
+      "evaluation_time_seconds": 32.421698331832886
+    },
+    {
+      "task": "PunjabiNewsClassification",
+      "type": "Classification",
+      "score": 0.755414,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PunjabiNewsClassification.json",
+      "evaluation_time_seconds": 20.268821716308594
+    },
+    {
+      "task": "RomaniBibleClustering",
+      "type": "Clustering",
+      "score": 0.405695,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/RomaniBibleClustering.json",
+      "evaluation_time_seconds": 33.662997007369995
+    },
+    {
+      "task": "ScalaClassification",
+      "type": "Classification",
+      "score": 0.729358,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ScalaClassification.json",
+      "evaluation_time_seconds": 187.18901586532593
+    },
+    {
+      "task": "SCIDOCS",
+      "type": "Retrieval",
+      "score": 0.23577,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SCIDOCS.json",
+      "evaluation_time_seconds": 910.2761018276215
+    },
+    {
+      "task": "SentimentAnalysisHindi",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SentimentAnalysisHindi.json",
+      "evaluation_time_seconds": 48.87894630432129
+    },
+    {
+      "task": "SIB200ClusteringS2S",
+      "type": "Clustering",
+      "score": 0.462256152284264,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SIB200ClusteringS2S.json",
+      "evaluation_time_seconds": 4092.8778381347656
+    },
+    {
+      "task": "SinhalaNewsClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SinhalaNewsClassification.json",
+      "evaluation_time_seconds": 91.349276304245
+    },
+    {
+      "task": "SiswatiNewsClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SiswatiNewsClassification.json",
+      "evaluation_time_seconds": 22.30208110809326
+    },
+    {
+      "task": "SlovakMovieReviewSentimentClassification",
+      "type": "Classification",
+      "score": 0.920703,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SlovakMovieReviewSentimentClassification.json",
+      "evaluation_time_seconds": 71.74456715583801
+    },
+    {
+      "task": "SpartQA",
+      "type": "Retrieval",
+      "score": 0.84768,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SpartQA.json",
+      "evaluation_time_seconds": 123.9427547454834
+    },
+    {
+      "task": "StackExchangeClustering.v2",
+      "type": "Clustering",
+      "score": 0.774981,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackExchangeClustering.v2.json",
+      "evaluation_time_seconds": 32.57481503486633
+    },
+    {
+      "task": "StackOverflowQA",
+      "type": "Retrieval",
+      "score": 0.93288,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackOverflowQA.json",
+      "evaluation_time_seconds": 795.3236141204834
+    },
+    {
+      "task": "SwahiliNewsClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwahiliNewsClassification.json",
+      "evaluation_time_seconds": 169.9932985305786
+    },
+    {
+      "task": "SwednClusteringP2P",
+      "type": "Clustering",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwednClusteringP2P.json",
+      "evaluation_time_seconds": 171.0290174484253
+    },
+    {
+      "task": "SwissJudgementClassification",
+      "type": "Classification",
+      "score": 0.621128,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwissJudgementClassification.json",
+      "evaluation_time_seconds": 390.07744455337524
+    },
+    {
+      "task": "TempReasonL1",
+      "type": "Retrieval",
+      "score": 0.33744,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TempReasonL1.json",
+      "evaluation_time_seconds": 194.54487013816833
+    },
+    {
+      "task": "ToxicConversationsClassification",
+      "type": "Classification",
+      "score": 0.909863,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ToxicConversationsClassification.json",
+      "evaluation_time_seconds": 72.55191612243652
+    },
+    {
+      "task": "TRECCOVID",
+      "type": "Retrieval",
+      "score": 0.86957,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TRECCOVID.json",
+      "evaluation_time_seconds": 6464.563143491745
+    },
+    {
+      "task": "TswanaNewsClassification",
+      "type": "Classification",
+      "score": 0.50883,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TswanaNewsClassification.json",
+      "evaluation_time_seconds": 92.29477596282959
+    },
+    {
+      "task": "TweetTopicSingleClassification",
+      "type": "Classification",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TweetTopicSingleClassification.json",
+      "evaluation_time_seconds": 36.02719569206238
+    },
+    {
+      "task": "TwitterHjerneRetrieval",
+      "type": "Retrieval",
+      "score": null,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TwitterHjerneRetrieval.json",
+      "evaluation_time_seconds": 4.885781764984131
+    },
+    {
+      "task": "WikiCitiesClustering",
+      "type": "Clustering",
+      "score": 0.939103,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikiCitiesClustering.json",
+      "evaluation_time_seconds": 217.0903811454773
+    },
+    {
+      "task": "WikiClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.3143725,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikiClusteringP2P.v2.json",
+      "evaluation_time_seconds": 985.8912365436554
+    },
+    {
+      "task": "WinoGrande",
+      "type": "Retrieval",
+      "score": 0.83421,
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WinoGrande.json",
+      "evaluation_time_seconds": 75.5790650844574
+    }
+  ],
+  "run_status": null,
+  "benchmark_process_pids": [
+    552735
+  ],
+  "invalid_json_files_skipped": 0,
+  "source_results": "/home/ravi/codex/mteb/results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected"
+}

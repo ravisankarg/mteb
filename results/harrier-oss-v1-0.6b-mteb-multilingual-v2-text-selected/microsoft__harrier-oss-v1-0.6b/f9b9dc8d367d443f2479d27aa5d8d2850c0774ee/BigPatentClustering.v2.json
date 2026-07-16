@@ -1,0 +1,53 @@
+{
+  "dataset_revision": "58a863a958586a5d6ba51088b94ac74a46aa864f",
+  "task_name": "BigPatentClustering.v2",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.410732,
+            0.369902,
+            0.400254,
+            0.343494,
+            0.340766,
+            0.387688,
+            0.373491,
+            0.35529,
+            0.348377,
+            0.341909
+          ]
+        },
+        "v_measure": 0.36719,
+        "v_measure_std": 0.024188,
+        "ami_scores": {
+          "Level 0": [
+            0.410273,
+            0.369426,
+            0.399795,
+            0.34299,
+            0.340253,
+            0.387211,
+            0.373009,
+            0.354787,
+            0.347867,
+            0.341398
+          ]
+        },
+        "ami": 0.366701,
+        "ami_std": 0.024208,
+        "main_score": 0.36719,
+        "hf_subset": "default",
+        "languages": [
+          "eng-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 8.479867458343506,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

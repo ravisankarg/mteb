@@ -1,0 +1,53 @@
+{
+  "dataset_revision": "e7a26af6f3ae46b30dde8737f02c07b1505bcc73",
+  "task_name": "MedrxivClusteringP2P.v2",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.440757,
+            0.435578,
+            0.423635,
+            0.425202,
+            0.444273,
+            0.434872,
+            0.437804,
+            0.437288,
+            0.445425,
+            0.440529
+          ]
+        },
+        "v_measure": 0.436536,
+        "v_measure_std": 0.00688,
+        "ami_scores": {
+          "Level 0": [
+            0.427936,
+            0.422762,
+            0.410462,
+            0.411974,
+            0.431416,
+            0.421886,
+            0.424982,
+            0.42431,
+            0.432842,
+            0.427775
+          ]
+        },
+        "ami": 0.423634,
+        "ami_std": 0.007046,
+        "main_score": 0.436536,
+        "hf_subset": "default",
+        "languages": [
+          "eng-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 91.13843274116516,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

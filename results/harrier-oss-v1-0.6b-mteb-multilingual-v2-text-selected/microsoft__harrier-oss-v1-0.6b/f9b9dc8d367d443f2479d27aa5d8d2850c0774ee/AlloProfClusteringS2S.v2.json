@@ -1,0 +1,53 @@
+{
+  "dataset_revision": "c802b993cf2a8dcaeadb6f9cc8ccd364e251feaa",
+  "task_name": "AlloProfClusteringS2S.v2",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.494414,
+            0.483209,
+            0.498554,
+            0.519628,
+            0.490145,
+            0.506166,
+            0.492189,
+            0.487669,
+            0.497593,
+            0.529196
+          ]
+        },
+        "v_measure": 0.499876,
+        "v_measure_std": 0.013809,
+        "ami_scores": {
+          "Level 0": [
+            0.4934,
+            0.482176,
+            0.497557,
+            0.518674,
+            0.489135,
+            0.505196,
+            0.491179,
+            0.486659,
+            0.496602,
+            0.528261
+          ]
+        },
+        "ami": 0.498884,
+        "ami_std": 0.013837,
+        "main_score": 0.499876,
+        "hf_subset": "default",
+        "languages": [
+          "fra-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 34.03324484825134,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

@@ -1,0 +1,285 @@
+{
+  "dataset_revision": "5dddcb139010208a28c3dcc2568560061c210097",
+  "task_name": "MasakhaNEWSClusteringS2S",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "v_measure": 0.615617,
+        "v_measure_std": 0.328744,
+        "v_measures": [
+          1.0,
+          0.18622,
+          0.407889,
+          0.483975,
+          1.0
+        ],
+        "main_score": 0.615617,
+        "hf_subset": "amh",
+        "languages": [
+          "amh-Ethi"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.550797,
+        "v_measure_std": 0.262974,
+        "v_measures": [
+          0.064641,
+          0.517079,
+          0.62244,
+          0.811675,
+          0.738151
+        ],
+        "main_score": 0.550797,
+        "hf_subset": "eng",
+        "languages": [
+          "eng-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.548814,
+        "v_measure_std": 0.316771,
+        "v_measures": [
+          1.0,
+          0.073122,
+          0.505623,
+          0.766661,
+          0.398666
+        ],
+        "main_score": 0.548814,
+        "hf_subset": "fra",
+        "languages": [
+          "fra-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.419136,
+        "v_measure_std": 0.211308,
+        "v_measures": [
+          0.14322,
+          0.280394,
+          0.600139,
+          0.35182,
+          0.720107
+        ],
+        "main_score": 0.419136,
+        "hf_subset": "hau",
+        "languages": [
+          "hau-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.576741,
+        "v_measure_std": 0.29455,
+        "v_measures": [
+          0.182866,
+          0.774145,
+          0.331384,
+          1.0,
+          0.59531
+        ],
+        "main_score": 0.576741,
+        "hf_subset": "ibo",
+        "languages": [
+          "ibo-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.731857,
+        "v_measure_std": 0.366424,
+        "v_measures": [
+          0.072661,
+          0.586624,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "main_score": 0.731857,
+        "hf_subset": "lin",
+        "languages": [
+          "lin-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.476236,
+        "v_measure_std": 0.433276,
+        "v_measures": [
+          0.004592,
+          0.159014,
+          1.0,
+          1.0,
+          0.217576
+        ],
+        "main_score": 0.476236,
+        "hf_subset": "lug",
+        "languages": [
+          "lug-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.389058,
+        "v_measure_std": 0.370117,
+        "v_measures": [
+          0.162881,
+          0.044437,
+          1.0,
+          0.103508,
+          0.634462
+        ],
+        "main_score": 0.389058,
+        "hf_subset": "orm",
+        "languages": [
+          "orm-Ethi"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.801913,
+        "v_measure_std": 0.13749,
+        "v_measures": [
+          0.812762,
+          0.686609,
+          0.618198,
+          0.891996,
+          1.0
+        ],
+        "main_score": 0.801913,
+        "hf_subset": "pcm",
+        "languages": [
+          "pcm-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.62248,
+        "v_measure_std": 0.361205,
+        "v_measures": [
+          0.304679,
+          0.111699,
+          1.0,
+          0.696024,
+          1.0
+        ],
+        "main_score": 0.62248,
+        "hf_subset": "run",
+        "languages": [
+          "run-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.562176,
+        "v_measure_std": 0.393856,
+        "v_measures": [
+          1.0,
+          0.565182,
+          0.067124,
+          0.178576,
+          1.0
+        ],
+        "main_score": 0.562176,
+        "hf_subset": "sna",
+        "languages": [
+          "sna-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.380335,
+        "v_measure_std": 0.348603,
+        "v_measures": [
+          0.252866,
+          1.0,
+          0.084294,
+          0.058081,
+          0.506435
+        ],
+        "main_score": 0.380335,
+        "hf_subset": "som",
+        "languages": [
+          "som-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.227544,
+        "v_measure_std": 0.180012,
+        "v_measures": [
+          0.242021,
+          0.059965,
+          0.000368,
+          0.487739,
+          0.347624
+        ],
+        "main_score": 0.227544,
+        "hf_subset": "swa",
+        "languages": [
+          "swa-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.601033,
+        "v_measure_std": 0.330354,
+        "v_measures": [
+          0.402466,
+          1.0,
+          0.365662,
+          1.0,
+          0.237039
+        ],
+        "main_score": 0.601033,
+        "hf_subset": "tir",
+        "languages": [
+          "tir-Ethi"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.397888,
+        "v_measure_std": 0.333582,
+        "v_measures": [
+          0.19143,
+          0.022614,
+          0.459054,
+          0.316344,
+          1.0
+        ],
+        "main_score": 0.397888,
+        "hf_subset": "xho",
+        "languages": [
+          "xho-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      },
+      {
+        "v_measure": 0.386817,
+        "v_measure_std": 0.355718,
+        "v_measures": [
+          1.0,
+          0.319337,
+          0.075256,
+          0.017111,
+          0.522381
+        ],
+        "main_score": 0.386817,
+        "hf_subset": "yor",
+        "languages": [
+          "yor-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 71.9098334312439,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

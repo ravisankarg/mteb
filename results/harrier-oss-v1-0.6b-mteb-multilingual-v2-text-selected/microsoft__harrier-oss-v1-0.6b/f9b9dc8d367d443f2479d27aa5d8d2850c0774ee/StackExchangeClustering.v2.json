@@ -1,0 +1,53 @@
+{
+  "dataset_revision": "6cbc1f7b2bc0622f2e39d2c77fa502909748c259",
+  "task_name": "StackExchangeClustering.v2",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.76815,
+            0.782663,
+            0.776205,
+            0.771983,
+            0.776402,
+            0.77782,
+            0.780252,
+            0.775107,
+            0.763624,
+            0.777604
+          ]
+        },
+        "v_measure": 0.774981,
+        "v_measure_std": 0.005384,
+        "ami_scores": {
+          "Level 0": [
+            0.744978,
+            0.760531,
+            0.753236,
+            0.748449,
+            0.753695,
+            0.754763,
+            0.757417,
+            0.752215,
+            0.740111,
+            0.75499
+          ]
+        },
+        "ami": 0.752038,
+        "ami_std": 0.005713,
+        "main_score": 0.774981,
+        "hf_subset": "default",
+        "languages": [
+          "eng-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 32.57481503486633,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

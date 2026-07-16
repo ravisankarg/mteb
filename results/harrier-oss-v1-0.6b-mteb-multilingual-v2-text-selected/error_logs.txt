@@ -1,0 +1,53 @@
+2026-07-16 14:08:27.315515 >>> StatcanDialogueDatasetRetrieval
+Traceback (most recent call last):
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/deprecated_evaluator.py", line 457, in run
+    task.load_data()
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval.py", line 270, in load_data
+    _process_data(split, lang)
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval.py", line 253, in _process_data
+    self.dataset[hf_subset][split] = RetrievalDatasetLoader(
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval_dataset_loaders.py", line 77, in __init__
+    self.dataset_configs = get_dataset_config_names(self.hf_repo, self.revision)
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/datasets/inspect.py", line 161, in get_dataset_config_names
+    dataset_module = dataset_module_factory(
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/datasets/load.py", line 1213, in dataset_module_factory
+    raise FileNotFoundError(
+FileNotFoundError: Couldn't find any data file at /home/ravi/codex/mteb/mteb/StatcanDialogueDatasetRetrieval. Couldn't find 'mteb/StatcanDialogueDatasetRetrieval' on the Hugging Face Hub either: LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.
+
+
+2026-07-16 14:10:07.581456 >>> WikipediaRetrievalMultilingual
+Traceback (most recent call last):
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/deprecated_evaluator.py", line 457, in run
+    task.load_data()
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval.py", line 270, in load_data
+    _process_data(split, lang)
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval.py", line 253, in _process_data
+    self.dataset[hf_subset][split] = RetrievalDatasetLoader(
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval_dataset_loaders.py", line 77, in __init__
+    self.dataset_configs = get_dataset_config_names(self.hf_repo, self.revision)
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/datasets/inspect.py", line 161, in get_dataset_config_names
+    dataset_module = dataset_module_factory(
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/datasets/load.py", line 1213, in dataset_module_factory
+    raise FileNotFoundError(
+FileNotFoundError: Couldn't find any data file at /home/ravi/codex/mteb/mteb/WikipediaRetrievalMultilingual. Couldn't find 'mteb/WikipediaRetrievalMultilingual' on the Hugging Face Hub either: LocalEntryNotFoundError: An error happened while trying to locate the file on the Hub and we cannot find the requested files in the local cache. Please check your connection and try again or make sure your Internet connection is on.
+
+
+2026-07-16 14:10:36.175632 >>> CovidRetrieval
+Traceback (most recent call last):
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/deprecated_evaluator.py", line 457, in run
+    task.load_data()
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval.py", line 273, in load_data
+    _process_data(split)
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval.py", line 253, in _process_data
+    self.dataset[hf_subset][split] = RetrievalDatasetLoader(
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/mteb/abstasks/retrieval_dataset_loaders.py", line 77, in __init__
+    self.dataset_configs = get_dataset_config_names(self.hf_repo, self.revision)
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/datasets/inspect.py", line 161, in get_dataset_config_names
+    dataset_module = dataset_module_factory(
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/datasets/load.py", line 1217, in dataset_module_factory
+    raise e1 from None
+  File "/home/ravi/codex/mteb/.venv/lib/python3.10/site-packages/datasets/load.py", line 1159, in dataset_module_factory
+    raise ConnectionError(f"Couldn't reach '{path}' on the Hub ({e.__class__.__name__})") from e
+ConnectionError: Couldn't reach 'mteb/CovidRetrieval' on the Hub (ReadTimeout)
+
+

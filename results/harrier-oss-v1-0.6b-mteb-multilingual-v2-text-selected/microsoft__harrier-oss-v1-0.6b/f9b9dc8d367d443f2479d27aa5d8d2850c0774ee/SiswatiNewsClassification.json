@@ -1,0 +1,142 @@
+{
+  "dataset_revision": "a93a678f0b4e3acb63eb2d46e0a1667a0800c54b",
+  "task_name": "SiswatiNewsClassification",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "train": [
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.55,
+            "f1": 0.286505,
+            "f1_weighted": 0.50743,
+            "precision": 0.293074,
+            "precision_weighted": 0.530593,
+            "recall": 0.320933,
+            "recall_weighted": 0.55,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.5625,
+            "f1": 0.288171,
+            "f1_weighted": 0.512167,
+            "precision": 0.291747,
+            "precision_weighted": 0.531337,
+            "recall": 0.323537,
+            "recall_weighted": 0.5625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.5875,
+            "f1": 0.297047,
+            "f1_weighted": 0.537559,
+            "precision": 0.297382,
+            "precision_weighted": 0.538686,
+            "recall": 0.328745,
+            "recall_weighted": 0.5875,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.5625,
+            "f1": 0.289492,
+            "f1_weighted": 0.505117,
+            "precision": 0.280004,
+            "precision_weighted": 0.513456,
+            "recall": 0.332837,
+            "recall_weighted": 0.5625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.5625,
+            "f1": 0.288236,
+            "f1_weighted": 0.507065,
+            "precision": 0.291586,
+            "precision_weighted": 0.527835,
+            "recall": 0.326885,
+            "recall_weighted": 0.5625,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.55,
+            "f1": 0.287013,
+            "f1_weighted": 0.502857,
+            "precision": 0.279718,
+            "precision_weighted": 0.508164,
+            "recall": 0.326885,
+            "recall_weighted": 0.55,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.5375,
+            "f1": 0.277494,
+            "f1_weighted": 0.485773,
+            "precision": 0.274517,
+            "precision_weighted": 0.499792,
+            "recall": 0.318328,
+            "recall_weighted": 0.5375,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.6,
+            "f1": 0.299505,
+            "f1_weighted": 0.554963,
+            "precision": 0.293167,
+            "precision_weighted": 0.571561,
+            "recall": 0.34065,
+            "recall_weighted": 0.6,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.5375,
+            "f1": 0.279834,
+            "f1_weighted": 0.489634,
+            "precision": 0.287829,
+            "precision_weighted": 0.526371,
+            "recall": 0.318328,
+            "recall_weighted": 0.5375,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.55,
+            "f1": 0.28358,
+            "f1_weighted": 0.493595,
+            "precision": 0.289188,
+            "precision_weighted": 0.525601,
+            "recall": 0.324281,
+            "recall_weighted": 0.55,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.56,
+        "f1": 0.287688,
+        "f1_weighted": 0.509616,
+        "precision": 0.287821,
+        "precision_weighted": 0.527339,
+        "recall": 0.326141,
+        "recall_weighted": 0.56,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.56,
+        "hf_subset": "default",
+        "languages": [
+          "ssw-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 22.30208110809326,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

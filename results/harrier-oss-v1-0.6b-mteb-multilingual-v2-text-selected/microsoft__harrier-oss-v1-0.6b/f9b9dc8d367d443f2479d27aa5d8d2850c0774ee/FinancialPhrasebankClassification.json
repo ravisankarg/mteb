@@ -1,0 +1,142 @@
+{
+  "dataset_revision": "44023d2ee430a3be2d2ee573801616d9e1392fbd",
+  "task_name": "FinancialPhrasebankClassification",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "train": [
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.952297,
+            "f1": 0.944436,
+            "f1_weighted": 0.951914,
+            "precision": 0.947603,
+            "precision_weighted": 0.952968,
+            "recall": 0.943249,
+            "recall_weighted": 0.952297,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.951855,
+            "f1": 0.943482,
+            "f1_weighted": 0.951595,
+            "precision": 0.942579,
+            "precision_weighted": 0.952691,
+            "recall": 0.946627,
+            "recall_weighted": 0.951855,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.950088,
+            "f1": 0.938427,
+            "f1_weighted": 0.950151,
+            "precision": 0.932329,
+            "precision_weighted": 0.951893,
+            "recall": 0.947909,
+            "recall_weighted": 0.950088,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.954947,
+            "f1": 0.947737,
+            "f1_weighted": 0.954604,
+            "precision": 0.953335,
+            "precision_weighted": 0.955257,
+            "recall": 0.943316,
+            "recall_weighted": 0.954947,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.946555,
+            "f1": 0.938498,
+            "f1_weighted": 0.945789,
+            "precision": 0.945116,
+            "precision_weighted": 0.948208,
+            "recall": 0.936158,
+            "recall_weighted": 0.946555,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.952739,
+            "f1": 0.94567,
+            "f1_weighted": 0.952886,
+            "precision": 0.936525,
+            "precision_weighted": 0.953503,
+            "recall": 0.955735,
+            "recall_weighted": 0.952739,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.953622,
+            "f1": 0.945384,
+            "f1_weighted": 0.953496,
+            "precision": 0.942113,
+            "precision_weighted": 0.95428,
+            "recall": 0.950346,
+            "recall_weighted": 0.953622,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.956714,
+            "f1": 0.949407,
+            "f1_weighted": 0.956505,
+            "precision": 0.950332,
+            "precision_weighted": 0.956844,
+            "recall": 0.949272,
+            "recall_weighted": 0.956714,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.955389,
+            "f1": 0.948403,
+            "f1_weighted": 0.955398,
+            "precision": 0.945148,
+            "precision_weighted": 0.955486,
+            "recall": 0.951835,
+            "recall_weighted": 0.955389,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.947438,
+            "f1": 0.933878,
+            "f1_weighted": 0.94788,
+            "precision": 0.923423,
+            "precision_weighted": 0.950485,
+            "recall": 0.949058,
+            "recall_weighted": 0.947438,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.952164,
+        "f1": 0.943532,
+        "f1_weighted": 0.952022,
+        "precision": 0.94185,
+        "precision_weighted": 0.953161,
+        "recall": 0.947351,
+        "recall_weighted": 0.952164,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.952164,
+        "hf_subset": "default",
+        "languages": [
+          "eng-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 44.57137441635132,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

@@ -1,0 +1,165 @@
+{
+  "dataset_revision": "36d9c05b5a4ba276554abc4eaaae87666d1e9c61",
+  "task_name": "IndicLangClassification",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.983694,
+            "f1": 0.980173,
+            "f1_weighted": 0.983616,
+            "precision": 0.982903,
+            "precision_weighted": 0.984059,
+            "recall": 0.978265,
+            "recall_weighted": 0.983694,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.984713,
+            "f1": 0.981721,
+            "f1_weighted": 0.984658,
+            "precision": 0.98389,
+            "precision_weighted": 0.985021,
+            "recall": 0.980211,
+            "recall_weighted": 0.984713,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.984516,
+            "f1": 0.981689,
+            "f1_weighted": 0.984465,
+            "precision": 0.983819,
+            "precision_weighted": 0.98486,
+            "recall": 0.980184,
+            "recall_weighted": 0.984516,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.984318,
+            "f1": 0.981521,
+            "f1_weighted": 0.984259,
+            "precision": 0.984429,
+            "precision_weighted": 0.98454,
+            "recall": 0.979172,
+            "recall_weighted": 0.984318,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.984318,
+            "f1": 0.981291,
+            "f1_weighted": 0.984247,
+            "precision": 0.984075,
+            "precision_weighted": 0.984574,
+            "recall": 0.979139,
+            "recall_weighted": 0.984318,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.984549,
+            "f1": 0.981997,
+            "f1_weighted": 0.984513,
+            "precision": 0.984512,
+            "precision_weighted": 0.984778,
+            "recall": 0.97994,
+            "recall_weighted": 0.984549,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.985798,
+            "f1": 0.98385,
+            "f1_weighted": 0.985777,
+            "precision": 0.98575,
+            "precision_weighted": 0.986021,
+            "recall": 0.982284,
+            "recall_weighted": 0.985798,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.984779,
+            "f1": 0.981993,
+            "f1_weighted": 0.984723,
+            "precision": 0.984404,
+            "precision_weighted": 0.985051,
+            "recall": 0.980136,
+            "recall_weighted": 0.984779,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.984581,
+            "f1": 0.981726,
+            "f1_weighted": 0.98452,
+            "precision": 0.984375,
+            "precision_weighted": 0.984891,
+            "recall": 0.979746,
+            "recall_weighted": 0.984581,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.983957,
+            "f1": 0.981003,
+            "f1_weighted": 0.983915,
+            "precision": 0.983396,
+            "precision_weighted": 0.98439,
+            "recall": 0.979306,
+            "recall_weighted": 0.983957,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.984522,
+        "f1": 0.981696,
+        "f1_weighted": 0.984469,
+        "precision": 0.984155,
+        "precision_weighted": 0.984818,
+        "recall": 0.979838,
+        "recall_weighted": 0.984522,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.984522,
+        "hf_subset": "default",
+        "languages": [
+          "asm-Beng",
+          "brx-Deva",
+          "ben-Beng",
+          "doi-Deva",
+          "gom-Deva",
+          "guj-Gujr",
+          "hin-Deva",
+          "kan-Knda",
+          "kas-Arab",
+          "kas-Deva",
+          "mai-Deva",
+          "mal-Mlym",
+          "mar-Deva",
+          "mni-Beng",
+          "mni-Mtei",
+          "npi-Deva",
+          "ory-Orya",
+          "pan-Guru",
+          "san-Deva",
+          "sat-Olck",
+          "snd-Arab",
+          "tam-Taml",
+          "tel-Telu",
+          "urd-Arab"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 874.2772245407104,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

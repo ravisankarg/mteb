@@ -1,0 +1,142 @@
+{
+  "dataset_revision": "57b79978c2a361b5b8161569d1470b30e5dda867",
+  "task_name": "TswanaNewsClassification",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.482546,
+            "f1": 0.498326,
+            "f1_weighted": 0.443523,
+            "precision": 0.462492,
+            "precision_weighted": 0.425658,
+            "recall": 0.582544,
+            "recall_weighted": 0.482546,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.537988,
+            "f1": 0.532334,
+            "f1_weighted": 0.478619,
+            "precision": 0.474629,
+            "precision_weighted": 0.440072,
+            "recall": 0.646076,
+            "recall_weighted": 0.537988,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.519507,
+            "f1": 0.510704,
+            "f1_weighted": 0.46898,
+            "precision": 0.478127,
+            "precision_weighted": 0.489126,
+            "recall": 0.615657,
+            "recall_weighted": 0.519507,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.492813,
+            "f1": 0.51077,
+            "f1_weighted": 0.455044,
+            "precision": 0.475896,
+            "precision_weighted": 0.437779,
+            "recall": 0.614595,
+            "recall_weighted": 0.492813,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.494867,
+            "f1": 0.495982,
+            "f1_weighted": 0.451634,
+            "precision": 0.476743,
+            "precision_weighted": 0.482581,
+            "recall": 0.598049,
+            "recall_weighted": 0.494867,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.527721,
+            "f1": 0.513726,
+            "f1_weighted": 0.470144,
+            "precision": 0.464733,
+            "precision_weighted": 0.43577,
+            "recall": 0.609392,
+            "recall_weighted": 0.527721,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.480493,
+            "f1": 0.479842,
+            "f1_weighted": 0.444541,
+            "precision": 0.465614,
+            "precision_weighted": 0.507129,
+            "recall": 0.606148,
+            "recall_weighted": 0.480493,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.558522,
+            "f1": 0.538536,
+            "f1_weighted": 0.529758,
+            "precision": 0.533952,
+            "precision_weighted": 0.593906,
+            "recall": 0.617675,
+            "recall_weighted": 0.558522,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.527721,
+            "f1": 0.518201,
+            "f1_weighted": 0.49985,
+            "precision": 0.500182,
+            "precision_weighted": 0.540054,
+            "recall": 0.609238,
+            "recall_weighted": 0.527721,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.466119,
+            "f1": 0.473936,
+            "f1_weighted": 0.442665,
+            "precision": 0.495905,
+            "precision_weighted": 0.557372,
+            "recall": 0.582409,
+            "recall_weighted": 0.466119,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.50883,
+        "f1": 0.507236,
+        "f1_weighted": 0.468476,
+        "precision": 0.482827,
+        "precision_weighted": 0.490945,
+        "recall": 0.608178,
+        "recall_weighted": 0.50883,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.50883,
+        "hf_subset": "default",
+        "languages": [
+          "tsn-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 92.29477596282959,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

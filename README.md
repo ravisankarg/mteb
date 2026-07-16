@@ -22,3 +22,49 @@ Here is a visual comparison of various embedding models based on their benchmark
 * **Top Performer**: `Qwen3 4B` dominates across all categories with an average score of **71.3%**, scoring particularly high on STS (80%).
 * **Permissive Licensing**: If you need a fully open commercial license (Apache or MIT), `Qwen3 4B` or `Harrier-OSS-v1 270M` are the leading choices.
 * **Efficiency vs. Performance**: `Jina v5 Text Nano 239M` achieves almost identical performance to its larger `Small 677M` counterpart while using less than half the parameter count, making it highly resource-efficient.
+
+<!-- HARrier-MTEB-RESULTS:START -->
+## Harrier OSS v1 0.6B · local MTEB snapshot
+
+This section is a timestamped local snapshot for [`microsoft/harrier-oss-v1-0.6b`](https://huggingface.co/microsoft/harrier-oss-v1-0.6b) on `MTEB(Multilingual, v2)`. It keeps only text-modality tasks in Classification, Clustering, Reranking, Retrieval, and STS: **73/99** selected tasks were available when this update was captured. The snapshot is published even when the evaluator is incomplete.
+
+**Captured:** `2026-07-16T09:50:06+00:00` · **Status:** **Still running** · **Overall mean task main score:** **68.0%** · **Raw artifacts:** [`summary.json`](results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json)
+
+### Result table
+
+Scores below are the unweighted mean of each finite MTEB `main_score` available at capture time; they are not an official leaderboard aggregate. The result-files column counts valid task files, while scored counts finite main scores. A dash means that no score was available for that family.
+
+| Task family | Result files | Scored | Mean main score | Best task score |
+| :--- | :---: | :---: | :---: | :---: |
+| Classification | 43/43 | 33 | 74.4% | 98.9% |
+| Clustering | 16/16 | 15 | 54.1% | 93.9% |
+| Reranking | 0/6 | 0 | — | — |
+| Retrieval | 14/18 | 11 | 67.9% | 94.4% |
+| STS | 0/16 | 0 | — | — |
+
+### Two test conditions
+
+| Condition | Verified setting | Scope | State |
+| :--- | :--- | :--- | :--- |
+| Today's local run | User-described as **full sequence length**; saved runtime config verifies `max_seq_length=512` | Same 99 selected text-only tasks | Still running |
+| Next comparison | Same model and same task filter with `max_seq_length=512` | 43 Classification · 16 Clustering · 6 Reranking · 18 Retrieval · 16 STS | Planned |
+
+The saved `run_config.json` is the source of truth for the current run; this page does not label it as a 32,768-token full-context run unless that setting is present in the artifact.
+
+### Highest completed task scores
+
+| Task | Family | Main score |
+| :--- | :--- | :---: |
+| `DBpediaClassification` | Classification | 98.9% |
+| `CyrillicTurkicLangClassification` | Classification | 98.7% |
+| `IndicLangClassification` | Classification | 98.5% |
+| `OdiaNewsClassification` | Classification | 95.4% |
+| `LegalBenchCorporateLobbying` | Retrieval | 94.4% |
+| `WikiCitiesClustering` | Clustering | 93.9% |
+| `NordicLangClassification` | Classification | 93.6% |
+| `StackOverflowQA` | Retrieval | 93.3% |
+| `AmazonCounterfactualClassification` | Classification | 92.8% |
+| `SlovakMovieReviewSentimentClassification` | Classification | 92.1% |
+
+The evaluator was still active at capture time (PID(s): 552735).
+<!-- HARrier-MTEB-RESULTS:END -->

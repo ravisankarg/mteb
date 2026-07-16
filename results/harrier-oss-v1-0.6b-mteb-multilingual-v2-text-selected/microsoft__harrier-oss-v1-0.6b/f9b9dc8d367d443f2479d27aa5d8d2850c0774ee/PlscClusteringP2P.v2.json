@@ -1,0 +1,53 @@
+{
+  "dataset_revision": "82128bcad8e4713bcaf0449ed7e02109aa00ca0c",
+  "task_name": "PlscClusteringP2P.v2",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.716534,
+            0.73783,
+            0.715171,
+            0.746518,
+            0.718774,
+            0.717343,
+            0.746349,
+            0.725492,
+            0.716323,
+            0.731813
+          ]
+        },
+        "v_measure": 0.727215,
+        "v_measure_std": 0.011925,
+        "ami_scores": {
+          "Level 0": [
+            0.713768,
+            0.735308,
+            0.712434,
+            0.744095,
+            0.716117,
+            0.714641,
+            0.743947,
+            0.722873,
+            0.713588,
+            0.729193
+          ]
+        },
+        "ami": 0.724596,
+        "ami_std": 0.012045,
+        "main_score": 0.727215,
+        "hf_subset": "default",
+        "languages": [
+          "pol-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 6.78178071975708,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}
