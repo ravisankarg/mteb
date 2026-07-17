@@ -1,5 +1,5 @@
 {
-  "captured_at_utc": "2026-07-17T14:44:37+00:00",
+  "captured_at_utc": "2026-07-17T15:20:54+00:00",
   "status": "running",
   "model": "microsoft/harrier-oss-v1-0.6b",
   "benchmark": "MTEB(Multilingual, v2)",
@@ -80,673 +80,4706 @@
       "task": "AfriSentiClassification",
       "type": "Classification",
       "score": 0.45311341666666666,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AfriSentiClassification.json",
+      "languages": [
+        "amh-Ethi",
+        "arq-Arab",
+        "ary-Arab",
+        "hau-Latn",
+        "ibo-Latn",
+        "kin-Latn",
+        "por-Latn",
+        "pcm-Latn",
+        "swa-Latn",
+        "twi-Latn",
+        "tso-Latn",
+        "yor-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 12,
+      "score_row_count": 12,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 394.49020552635193
     },
     {
       "task": "AILAStatutes",
       "type": "Retrieval",
       "score": 0.40324,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AILAStatutes.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 6.526744604110718
     },
     {
       "task": "AlloProfClusteringS2S.v2",
       "type": "Clustering",
       "score": 0.499876,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AlloProfClusteringS2S.v2.json",
+      "languages": [
+        "fra-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 34.03324484825134
     },
     {
       "task": "AlloprofReranking",
       "type": "Reranking",
       "score": 0.7761,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AlloprofReranking.json",
+      "languages": [
+        "fra-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 1581.956624031067
     },
     {
       "task": "AmazonCounterfactualClassification",
       "type": "Classification",
       "score": 0.925195125,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AmazonCounterfactualClassification.json",
+      "languages": [
+        "eng-Latn",
+        "deu-Latn",
+        "jpn-Jpan"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 4,
+      "score_row_count": 8,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 180.24424052238464
     },
     {
       "task": "ArguAna",
       "type": "Retrieval",
       "score": 0.65063,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArguAna.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 350.817759513855
     },
     {
       "task": "ArXivHierarchicalClusteringP2P",
       "type": "Clustering",
       "score": 0.631091,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArXivHierarchicalClusteringP2P.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 8.967823505401611
     },
     {
       "task": "ArXivHierarchicalClusteringS2S",
       "type": "Clustering",
       "score": 0.631205,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArXivHierarchicalClusteringS2S.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 6.014223098754883
     },
     {
       "task": "BelebeleRetrieval",
       "type": "Retrieval",
       "score": 0.771113164893617,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BelebeleRetrieval.json",
+      "languages": [
+        "acm-Arab",
+        "eng-Latn",
+        "afr-Latn",
+        "als-Latn",
+        "amh-Ethi",
+        "apc-Arab",
+        "arb-Arab",
+        "arb-Latn",
+        "ars-Arab",
+        "ary-Arab",
+        "arz-Arab",
+        "asm-Beng",
+        "azj-Latn",
+        "bam-Latn",
+        "ben-Beng",
+        "ben-Latn",
+        "bod-Tibt",
+        "bul-Cyrl",
+        "cat-Latn",
+        "ceb-Latn",
+        "ces-Latn",
+        "ckb-Arab",
+        "dan-Latn",
+        "deu-Latn",
+        "ell-Grek",
+        "est-Latn",
+        "eus-Latn",
+        "fin-Latn",
+        "fra-Latn",
+        "fuv-Latn",
+        "gaz-Latn",
+        "grn-Latn",
+        "guj-Gujr",
+        "hat-Latn",
+        "hau-Latn",
+        "heb-Hebr",
+        "hin-Deva",
+        "hin-Latn",
+        "hrv-Latn",
+        "hun-Latn",
+        "hye-Armn",
+        "ibo-Latn",
+        "ilo-Latn",
+        "ind-Latn",
+        "isl-Latn",
+        "ita-Latn",
+        "jav-Latn",
+        "jpn-Jpan",
+        "kac-Latn",
+        "kan-Knda",
+        "kat-Geor",
+        "kaz-Cyrl",
+        "kea-Latn",
+        "khk-Cyrl",
+        "khm-Khmr",
+        "kin-Latn",
+        "kir-Cyrl",
+        "kor-Hang",
+        "lao-Laoo",
+        "lin-Latn",
+        "lit-Latn",
+        "lug-Latn",
+        "luo-Latn",
+        "lvs-Latn",
+        "mal-Mlym",
+        "mar-Deva",
+        "mkd-Cyrl",
+        "mlt-Latn",
+        "mri-Latn",
+        "mya-Mymr",
+        "nld-Latn",
+        "nob-Latn",
+        "npi-Deva",
+        "npi-Latn",
+        "nso-Latn",
+        "nya-Latn",
+        "ory-Orya",
+        "pan-Guru",
+        "pbt-Arab",
+        "pes-Arab",
+        "plt-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "ron-Latn",
+        "rus-Cyrl",
+        "shn-Mymr",
+        "sin-Latn",
+        "sin-Sinh",
+        "slk-Latn",
+        "slv-Latn",
+        "sna-Latn",
+        "snd-Arab",
+        "som-Latn",
+        "sot-Latn",
+        "spa-Latn",
+        "srp-Cyrl",
+        "ssw-Latn",
+        "sun-Latn",
+        "swe-Latn",
+        "swh-Latn",
+        "tam-Taml",
+        "tel-Telu",
+        "tgk-Cyrl",
+        "tgl-Latn",
+        "tha-Thai",
+        "tir-Ethi",
+        "tsn-Latn",
+        "tso-Latn",
+        "tur-Latn",
+        "ukr-Cyrl",
+        "urd-Arab",
+        "urd-Latn",
+        "uzn-Latn",
+        "vie-Latn",
+        "war-Latn",
+        "wol-Latn",
+        "xho-Latn",
+        "yor-Latn",
+        "zho-Hans",
+        "zho-Hant",
+        "zsm-Latn",
+        "zul-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 376,
+      "score_row_count": 376,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 11094.296217918396
     },
     {
       "task": "BigPatentClustering.v2",
       "type": "Clustering",
       "score": 0.36719,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BigPatentClustering.v2.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 8.479867458343506
     },
     {
       "task": "BiorxivClusteringP2P.v2",
       "type": "Clustering",
       "score": 0.505452,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BiorxivClusteringP2P.v2.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 113.75826334953308
     },
     {
       "task": "BulgarianStoreReviewSentimentClassfication",
       "type": "Classification",
       "score": 0.79011,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BulgarianStoreReviewSentimentClassfication.json",
+      "languages": [
+        "bul-Cyrl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 15.779058694839478
     },
     {
       "task": "CataloniaTweetClassification",
       "type": "Classification",
       "score": 0.700388,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CataloniaTweetClassification.json",
+      "languages": [
+        "spa-Latn",
+        "cat-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 2,
+      "score_row_count": 4,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 185.58488607406616
     },
     {
       "task": "CLSClusteringP2P.v2",
       "type": "Clustering",
       "score": 0.596062,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CLSClusteringP2P.v2.json",
+      "languages": [
+        "cmn-Hans"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 57.93615174293518
     },
     {
       "task": "CovidRetrieval",
       "type": "Retrieval",
       "score": 0.82781,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CovidRetrieval.json",
+      "languages": [
+        "cmn-Hans"
+      ],
+      "eval_splits": [
+        "dev"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 3437.3339474201202
     },
     {
       "task": "CSFDSKMovieReviewSentimentClassification",
       "type": "Classification",
       "score": 0.593945,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CSFDSKMovieReviewSentimentClassification.json",
+      "languages": [
+        "slk-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 101.86114001274109
     },
     {
       "task": "CyrillicTurkicLangClassification",
       "type": "Classification",
       "score": 0.987402,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CyrillicTurkicLangClassification.json",
+      "languages": [
+        "bak-Cyrl",
+        "chv-Cyrl",
+        "tat-Cyrl",
+        "kir-Cyrl",
+        "rus-Cyrl",
+        "kaz-Cyrl",
+        "tyv-Cyrl",
+        "krc-Cyrl",
+        "sah-Cyrl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 63.1019024848938
     },
     {
       "task": "CzechProductReviewSentimentClassification",
       "type": "Classification",
       "score": 0.704785,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CzechProductReviewSentimentClassification.json",
+      "languages": [
+        "ces-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 71.01161432266235
     },
     {
       "task": "DalajClassification",
       "type": "Classification",
       "score": 0.503378,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/DalajClassification.json",
+      "languages": [
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 23.59722661972046
     },
     {
       "task": "DBpediaClassification",
       "type": "Classification",
       "score": 0.989453,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/DBpediaClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 82.10091948509216
     },
     {
       "task": "EstonianValenceClassification",
       "type": "Classification",
       "score": 0.586064,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/EstonianValenceClassification.json",
+      "languages": [
+        "est-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 34.32381010055542
     },
     {
       "task": "FaroeseSTS",
       "type": "STS",
       "score": 0.789675,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FaroeseSTS.json",
+      "languages": [
+        "fao-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 6.689874172210693
     },
     {
       "task": "FilipinoShopeeReviewsClassification",
       "type": "Classification",
       "score": 0.432837,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FilipinoShopeeReviewsClassification.json",
+      "languages": [
+        "fil-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 94.467698097229
     },
     {
       "task": "FinancialPhrasebankClassification",
       "type": "Classification",
       "score": 0.952164,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinancialPhrasebankClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 44.57137441635132
     },
     {
       "task": "FinParaSTS",
       "type": "STS",
       "score": 0.2382715,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinParaSTS.json",
+      "languages": [
+        "fin-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 22.787299156188965
     },
     {
       "task": "GermanSTSBenchmark",
       "type": "STS",
       "score": 0.8568635,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GermanSTSBenchmark.json",
+      "languages": [
+        "deu-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 29.47030282020569
     },
     {
       "task": "GreekLegalCodeClassification",
       "type": "Classification",
       "score": 0.5775145,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GreekLegalCodeClassification.json",
+      "languages": [
+        "ell-Grek"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 2032.569123506546
     },
     {
       "task": "GujaratiNewsClassification",
       "type": "Classification",
       "score": 0.871017,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GujaratiNewsClassification.json",
+      "languages": [
+        "guj-Gujr"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 32.045501708984375
     },
     {
       "task": "HagridRetrieval",
       "type": "Retrieval",
       "score": 0.98841,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/HagridRetrieval.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "dev"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 14.033801078796387
     },
     {
       "task": "HALClusteringS2S.v2",
       "type": "Clustering",
       "score": 0.300898,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/HALClusteringS2S.v2.json",
+      "languages": [
+        "fra-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 29.77826189994812
     },
     {
       "task": "IndicCrosslingualSTS",
       "type": "STS",
       "score": 0.53351625,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndicCrosslingualSTS.json",
+      "languages": [
+        "eng-Latn",
+        "asm-Beng",
+        "ben-Beng",
+        "guj-Gujr",
+        "hin-Deva",
+        "kan-Knda",
+        "mal-Mlym",
+        "mar-Deva",
+        "ory-Orya",
+        "pan-Guru",
+        "tam-Taml",
+        "tel-Telu",
+        "urd-Arab"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 12,
+      "score_row_count": 12,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 103.97966241836548
     },
     {
       "task": "IndicLangClassification",
       "type": "Classification",
       "score": 0.984522,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndicLangClassification.json",
+      "languages": [
+        "asm-Beng",
+        "brx-Deva",
+        "ben-Beng",
+        "doi-Deva",
+        "gom-Deva",
+        "guj-Gujr",
+        "hin-Deva",
+        "kan-Knda",
+        "kas-Arab",
+        "kas-Deva",
+        "mai-Deva",
+        "mal-Mlym",
+        "mar-Deva",
+        "mni-Beng",
+        "mni-Mtei",
+        "npi-Deva",
+        "ory-Orya",
+        "pan-Guru",
+        "san-Deva",
+        "sat-Olck",
+        "snd-Arab",
+        "tam-Taml",
+        "tel-Telu",
+        "urd-Arab"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 874.2772245407104
     },
     {
       "task": "IndonesianIdClickbaitClassification",
       "type": "Classification",
       "score": 0.665137,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndonesianIdClickbaitClassification.json",
+      "languages": [
+        "ind-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 41.54520034790039
     },
     {
       "task": "IsiZuluNewsClassification",
       "type": "Classification",
       "score": 0.367819,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IsiZuluNewsClassification.json",
+      "languages": [
+        "zul-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 33.27895641326904
     },
     {
       "task": "ItaCaseholdClassification",
       "type": "Classification",
       "score": 0.804072,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ItaCaseholdClassification.json",
+      "languages": [
+        "ita-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 72.75580096244812
     },
     {
       "task": "JSICK",
       "type": "STS",
       "score": 0.85844,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/JSICK.json",
+      "languages": [
+        "jpn-Jpan"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 16.15677261352539
     },
     {
       "task": "KorSarcasmClassification",
       "type": "Classification",
       "score": 0.680127,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/KorSarcasmClassification.json",
+      "languages": [
+        "kor-Hang"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 40.64134168624878
     },
     {
       "task": "KurdishSentimentClassification",
       "type": "Classification",
       "score": 0.878661,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/KurdishSentimentClassification.json",
+      "languages": [
+        "kur-Arab"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 42.04114055633545
     },
     {
       "task": "LegalBenchCorporateLobbying",
       "type": "Retrieval",
       "score": 0.94389,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LegalBenchCorporateLobbying.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 15.344615459442139
     },
     {
       "task": "LEMBPasskeyRetrieval",
       "type": "Retrieval",
       "score": 0.3875,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LEMBPasskeyRetrieval.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test_256",
+        "test_512",
+        "test_1024",
+        "test_2048",
+        "test_4096",
+        "test_8192",
+        "test_16384",
+        "test_32768"
+      ],
+      "subset_count": 1,
+      "score_row_count": 8,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 64.60266828536987
     },
     {
       "task": "MacedonianTweetSentimentClassification",
       "type": "Classification",
       "score": 0.666813,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MacedonianTweetSentimentClassification.json",
+      "languages": [
+        "mkd-Cyrl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 26.13809370994568
     },
     {
       "task": "MasakhaNEWSClassification",
       "type": "Classification",
       "score": 0.8354708125,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MasakhaNEWSClassification.json",
+      "languages": [
+        "amh-Ethi",
+        "eng-Latn",
+        "fra-Latn",
+        "hau-Latn",
+        "ibo-Latn",
+        "lin-Latn",
+        "lug-Latn",
+        "orm-Ethi",
+        "pcm-Latn",
+        "run-Latn",
+        "sna-Latn",
+        "som-Latn",
+        "swa-Latn",
+        "tir-Ethi",
+        "xho-Latn",
+        "yor-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 16,
+      "score_row_count": 16,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 784.1680624485016
     },
     {
       "task": "MasakhaNEWSClusteringS2S",
       "type": "Clustering",
       "score": 0.518027625,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MasakhaNEWSClusteringS2S.json",
+      "languages": [
+        "amh-Ethi",
+        "eng-Latn",
+        "fra-Latn",
+        "hau-Latn",
+        "ibo-Latn",
+        "lin-Latn",
+        "lug-Latn",
+        "orm-Ethi",
+        "pcm-Latn",
+        "run-Latn",
+        "sna-Latn",
+        "som-Latn",
+        "swa-Latn",
+        "tir-Ethi",
+        "xho-Latn",
+        "yor-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 16,
+      "score_row_count": 16,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 71.9098334312439
     },
     {
       "task": "MassiveIntentClassification",
       "type": "Classification",
       "score": 0.6666616764705883,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MassiveIntentClassification.json",
+      "languages": [
+        "afr-Latn",
+        "amh-Ethi",
+        "ara-Arab",
+        "aze-Latn",
+        "ben-Beng",
+        "cym-Latn",
+        "dan-Latn",
+        "deu-Latn",
+        "ell-Grek",
+        "eng-Latn",
+        "spa-Latn",
+        "fas-Arab",
+        "fin-Latn",
+        "fra-Latn",
+        "heb-Hebr",
+        "hin-Deva",
+        "hun-Latn",
+        "hye-Armn",
+        "ind-Latn",
+        "isl-Latn",
+        "ita-Latn",
+        "jpn-Jpan",
+        "jav-Latn",
+        "kat-Geor",
+        "khm-Khmr",
+        "kan-Knda",
+        "kor-Kore",
+        "lav-Latn",
+        "mal-Mlym",
+        "mon-Cyrl",
+        "msa-Latn",
+        "mya-Mymr",
+        "nob-Latn",
+        "nld-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "ron-Latn",
+        "rus-Cyrl",
+        "slv-Latn",
+        "sqi-Latn",
+        "swe-Latn",
+        "swa-Latn",
+        "tam-Taml",
+        "tel-Telu",
+        "tha-Thai",
+        "tgl-Latn",
+        "tur-Latn",
+        "urd-Arab",
+        "vie-Latn",
+        "cmo-Hans",
+        "cmo-Hant"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 51,
+      "score_row_count": 102,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 10631.702560663223
     },
     {
       "task": "MedrxivClusteringP2P.v2",
       "type": "Clustering",
       "score": 0.436536,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MedrxivClusteringP2P.v2.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 91.13843274116516
     },
     {
       "task": "MLQARetrieval",
       "type": "Retrieval",
       "score": 0.722565612244898,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MLQARetrieval.json",
+      "languages": [
+        "ara-Arab",
+        "deu-Latn",
+        "eng-Latn",
+        "spa-Latn",
+        "hin-Deva",
+        "vie-Latn",
+        "zho-Hans"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 49,
+      "score_row_count": 98,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 7857.372741699219
     },
     {
       "task": "MultiHateClassification",
       "type": "Classification",
       "score": 0.6493363636363636,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MultiHateClassification.json",
+      "languages": [
+        "ara-Arab",
+        "cmn-Hans",
+        "eng-Latn",
+        "deu-Latn",
+        "fra-Latn",
+        "hin-Deva",
+        "ita-Latn",
+        "nld-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "spa-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 11,
+      "score_row_count": 11,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 283.3660011291504
     },
     {
       "task": "NepaliNewsClassification",
       "type": "Classification",
       "score": 0.958105,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NepaliNewsClassification.json",
+      "languages": [
+        "nep-Deva"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 84.09533071517944
     },
     {
       "task": "NordicLangClassification",
       "type": "Classification",
       "score": 0.935733,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NordicLangClassification.json",
+      "languages": [
+        "nob-Latn",
+        "nno-Latn",
+        "dan-Latn",
+        "swe-Latn",
+        "isl-Latn",
+        "fao-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 97.85717749595642
     },
     {
       "task": "NusaParagraphEmotionClassification",
       "type": "Classification",
       "score": 0.6765434,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NusaParagraphEmotionClassification.json",
+      "languages": [
+        "bbc-Latn",
+        "bew-Latn",
+        "bug-Latn",
+        "jav-Latn",
+        "mad-Latn",
+        "mak-Latn",
+        "min-Latn",
+        "mui-Latn",
+        "rej-Latn",
+        "sun-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 10,
+      "score_row_count": 10,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 453.27334213256836
     },
     {
       "task": "NusaX-senti",
       "type": "Classification",
       "score": 0.6655208333333333,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NusaX-senti.json",
+      "languages": [
+        "ace-Latn",
+        "ban-Latn",
+        "bjn-Latn",
+        "bug-Latn",
+        "eng-Latn",
+        "ind-Latn",
+        "jav-Latn",
+        "mad-Latn",
+        "min-Latn",
+        "nij-Latn",
+        "sun-Latn",
+        "bbc-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 12,
+      "score_row_count": 12,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 131.71472597122192
     },
     {
       "task": "OdiaNewsClassification",
       "type": "Classification",
       "score": 0.953719,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/OdiaNewsClassification.json",
+      "languages": [
+        "ory-Orya"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 56.42018246650696
     },
     {
       "task": "PAC",
       "type": "Classification",
       "score": 0.752853,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PAC.json",
+      "languages": [
+        "pol-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 80.72510290145874
     },
     {
       "task": "PlscClusteringP2P.v2",
       "type": "Clustering",
       "score": 0.727215,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PlscClusteringP2P.v2.json",
+      "languages": [
+        "pol-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 6.78178071975708
     },
     {
       "task": "PoemSentimentClassification",
       "type": "Classification",
       "score": 0.8320835,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PoemSentimentClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 10.115655422210693
     },
     {
       "task": "PolEmo2.0-OUT",
       "type": "Classification",
       "score": 0.702429,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PolEmo2.0-OUT.json",
+      "languages": [
+        "pol-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 32.421698331832886
     },
     {
       "task": "PunjabiNewsClassification",
       "type": "Classification",
       "score": 0.755414,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PunjabiNewsClassification.json",
+      "languages": [
+        "pan-Guru"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 20.268821716308594
     },
     {
       "task": "RomaniBibleClustering",
       "type": "Clustering",
       "score": 0.405695,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/RomaniBibleClustering.json",
+      "languages": [
+        "rom-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 33.662997007369995
     },
     {
       "task": "RuBQReranking",
       "type": "Reranking",
       "score": 0.74562,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/RuBQReranking.json",
+      "languages": [
+        "rus-Cyrl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 1033.7475006580353
     },
     {
       "task": "ScalaClassification",
       "type": "Classification",
       "score": 0.729358,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ScalaClassification.json",
+      "languages": [
+        "dan-Latn",
+        "nob-Latn",
+        "nno-Latn",
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 4,
+      "score_row_count": 4,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 187.18901586532593
     },
     {
       "task": "SCIDOCS",
       "type": "Retrieval",
       "score": 0.23577,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SCIDOCS.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 910.2761018276215
     },
     {
       "task": "SemRel24STS",
       "type": "STS",
       "score": 0.6776510833333333,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SemRel24STS.json",
+      "languages": [
+        "afr-Latn",
+        "amh-Ethi",
+        "arb-Arab",
+        "arq-Arab",
+        "ary-Arab",
+        "eng-Latn",
+        "hau-Latn",
+        "hin-Deva",
+        "ind-Latn",
+        "kin-Latn",
+        "mar-Deva",
+        "tel-Telu"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 12,
+      "score_row_count": 12,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 114.18345856666565
     },
     {
       "task": "SentimentAnalysisHindi",
       "type": "Classification",
       "score": 0.681697,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SentimentAnalysisHindi.json",
+      "languages": [
+        "hin-Deva"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 48.87894630432129
     },
     {
       "task": "SIB200ClusteringS2S",
       "type": "Clustering",
       "score": 0.462256152284264,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SIB200ClusteringS2S.json",
+      "languages": [
+        "ace-Latn",
+        "acm-Arab",
+        "acq-Arab",
+        "aeb-Arab",
+        "afr-Latn",
+        "ajp-Arab",
+        "aka-Latn",
+        "als-Latn",
+        "amh-Ethi",
+        "apc-Arab",
+        "arb-Latn",
+        "ars-Arab",
+        "ary-Arab",
+        "arz-Arab",
+        "asm-Beng",
+        "ast-Latn",
+        "awa-Deva",
+        "ayr-Latn",
+        "azb-Arab",
+        "azj-Latn",
+        "bak-Cyrl",
+        "bam-Latn",
+        "ban-Latn",
+        "bel-Cyrl",
+        "bem-Latn",
+        "ben-Beng",
+        "bho-Deva",
+        "bjn-Latn",
+        "bod-Tibt",
+        "bos-Latn",
+        "bug-Latn",
+        "bul-Cyrl",
+        "cat-Latn",
+        "ceb-Latn",
+        "ces-Latn",
+        "cjk-Latn",
+        "ckb-Arab",
+        "crh-Latn",
+        "cym-Latn",
+        "dan-Latn",
+        "deu-Latn",
+        "dik-Latn",
+        "dyu-Latn",
+        "dzo-Tibt",
+        "ell-Grek",
+        "eng-Latn",
+        "epo-Latn",
+        "est-Latn",
+        "eus-Latn",
+        "ewe-Latn",
+        "fao-Latn",
+        "fij-Latn",
+        "fin-Latn",
+        "fon-Latn",
+        "fra-Latn",
+        "fur-Latn",
+        "fuv-Latn",
+        "gaz-Latn",
+        "gla-Latn",
+        "gle-Latn",
+        "glg-Latn",
+        "grn-Latn",
+        "guj-Gujr",
+        "hat-Latn",
+        "hau-Latn",
+        "heb-Hebr",
+        "hin-Deva",
+        "hne-Deva",
+        "hrv-Latn",
+        "hun-Latn",
+        "hye-Armn",
+        "ibo-Latn",
+        "ilo-Latn",
+        "ind-Latn",
+        "isl-Latn",
+        "ita-Latn",
+        "jav-Latn",
+        "jpn-Jpan",
+        "kab-Latn",
+        "kac-Latn",
+        "kam-Latn",
+        "kan-Knda",
+        "kas-Deva",
+        "kat-Geor",
+        "kaz-Cyrl",
+        "kbp-Latn",
+        "kea-Latn",
+        "khk-Cyrl",
+        "khm-Khmr",
+        "kik-Latn",
+        "kin-Latn",
+        "kir-Cyrl",
+        "kmb-Latn",
+        "kmr-Latn",
+        "knc-Latn",
+        "kon-Latn",
+        "kor-Hang",
+        "lao-Laoo",
+        "lij-Latn",
+        "lim-Latn",
+        "lin-Latn",
+        "lit-Latn",
+        "lmo-Latn",
+        "ltg-Latn",
+        "ltz-Latn",
+        "lua-Latn",
+        "lug-Latn",
+        "luo-Latn",
+        "lus-Latn",
+        "lvs-Latn",
+        "mag-Deva",
+        "mai-Deva",
+        "mal-Mlym",
+        "mar-Deva",
+        "min-Latn",
+        "mkd-Cyrl",
+        "mlt-Latn",
+        "mni-Beng",
+        "mos-Latn",
+        "mri-Latn",
+        "mya-Mymr",
+        "nld-Latn",
+        "nno-Latn",
+        "nob-Latn",
+        "npi-Deva",
+        "nqo-Nkoo",
+        "nso-Latn",
+        "nus-Latn",
+        "nya-Latn",
+        "oci-Latn",
+        "ory-Orya",
+        "pag-Latn",
+        "pan-Guru",
+        "pap-Latn",
+        "pbt-Arab",
+        "pes-Arab",
+        "plt-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "prs-Arab",
+        "quy-Latn",
+        "ron-Latn",
+        "run-Latn",
+        "rus-Cyrl",
+        "sag-Latn",
+        "san-Deva",
+        "sat-Olck",
+        "scn-Latn",
+        "shn-Mymr",
+        "sin-Sinh",
+        "slk-Latn",
+        "slv-Latn",
+        "smo-Latn",
+        "sna-Latn",
+        "snd-Arab",
+        "som-Latn",
+        "sot-Latn",
+        "spa-Latn",
+        "srd-Latn",
+        "srp-Cyrl",
+        "ssw-Latn",
+        "sun-Latn",
+        "swe-Latn",
+        "swh-Latn",
+        "szl-Latn",
+        "tam-Taml",
+        "taq-Tfng",
+        "tat-Cyrl",
+        "tel-Telu",
+        "tgk-Cyrl",
+        "tgl-Latn",
+        "tha-Thai",
+        "tir-Ethi",
+        "tpi-Latn",
+        "tsn-Latn",
+        "tso-Latn",
+        "tuk-Latn",
+        "tum-Latn",
+        "tur-Latn",
+        "twi-Latn",
+        "tzm-Tfng",
+        "uig-Arab",
+        "ukr-Cyrl",
+        "umb-Latn",
+        "urd-Arab",
+        "uzn-Latn",
+        "vec-Latn",
+        "vie-Latn",
+        "war-Latn",
+        "wol-Latn",
+        "xho-Latn",
+        "ydd-Hebr",
+        "yor-Latn",
+        "yue-Hant",
+        "zho-Hant",
+        "zsm-Latn",
+        "zul-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 197,
+      "score_row_count": 197,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 4092.8778381347656
     },
     {
       "task": "SICK-R",
       "type": "STS",
       "score": 0.838253,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SICK-R.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 63.07639718055725
     },
     {
       "task": "SinhalaNewsClassification",
       "type": "Classification",
       "score": 0.734033,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SinhalaNewsClassification.json",
+      "languages": [
+        "sin-Sinh"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 91.349276304245
     },
     {
       "task": "SiswatiNewsClassification",
       "type": "Classification",
       "score": 0.56,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SiswatiNewsClassification.json",
+      "languages": [
+        "ssw-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 22.30208110809326
     },
     {
       "task": "SlovakMovieReviewSentimentClassification",
       "type": "Classification",
       "score": 0.920703,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SlovakMovieReviewSentimentClassification.json",
+      "languages": [
+        "slk-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 71.74456715583801
     },
     {
       "task": "SpartQA",
       "type": "Retrieval",
       "score": 0.84768,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SpartQA.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 123.9427547454834
     },
     {
       "task": "StackExchangeClustering.v2",
       "type": "Clustering",
       "score": 0.774981,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackExchangeClustering.v2.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 32.57481503486633
     },
     {
       "task": "StackOverflowQA",
       "type": "Retrieval",
       "score": 0.93288,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackOverflowQA.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 795.3236141204834
     },
     {
       "task": "StatcanDialogueDatasetRetrieval",
       "type": "Retrieval",
       "score": 0.482875,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StatcanDialogueDatasetRetrieval.json",
+      "languages": [
+        "eng-Latn",
+        "fra-Latn"
+      ],
+      "eval_splits": [
+        "dev",
+        "test"
+      ],
+      "subset_count": 2,
+      "score_row_count": 4,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 1579.190021276474
     },
     {
       "task": "STS12",
       "type": "STS",
       "score": 0.80971,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS12.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 29.18462896347046
     },
     {
       "task": "STS13",
       "type": "STS",
       "score": 0.879495,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS13.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 11.901770830154419
     },
     {
       "task": "STS14",
       "type": "STS",
       "score": 0.845769,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS14.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 29.734013080596924
     },
     {
       "task": "STS15",
       "type": "STS",
       "score": 0.9016,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS15.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 24.84062695503235
     },
     {
       "task": "STS17",
       "type": "STS",
       "score": 0.865266,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS17.json",
+      "languages": [
+        "kor-Hang",
+        "ara-Arab",
+        "eng-Latn",
+        "deu-Latn",
+        "tur-Latn",
+        "spa-Latn",
+        "fra-Latn",
+        "ita-Latn",
+        "nld-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 11,
+      "score_row_count": 11,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 57.14726972579956
     },
     {
       "task": "STS22.v2",
       "type": "STS",
       "score": 0.7145253888888888,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS22.v2.json",
+      "languages": [
+        "eng-Latn",
+        "deu-Latn",
+        "spa-Latn",
+        "pol-Latn",
+        "tur-Latn",
+        "ara-Arab",
+        "rus-Cyrl",
+        "cmn-Hans",
+        "fra-Latn",
+        "ita-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 18,
+      "score_row_count": 18,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 476.6939640045166
     },
     {
       "task": "STSB",
       "type": "STS",
       "score": 0.835854,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSB.json",
+      "languages": [
+        "cmn-Hans"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 22.767951488494873
     },
     {
       "task": "STSBenchmark",
       "type": "STS",
       "score": 0.893267,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSBenchmark.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 11.396012544631958
     },
     {
       "task": "STSES",
       "type": "STS",
       "score": 0.790164,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSES.json",
+      "languages": [
+        "spa-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 3.9816832542419434
     },
     {
       "task": "SwahiliNewsClassification",
       "type": "Classification",
       "score": 0.592822,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwahiliNewsClassification.json",
+      "languages": [
+        "swa-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 169.9932985305786
     },
     {
       "task": "SwednClusteringP2P",
       "type": "Clustering",
       "score": 0.5135045,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwednClusteringP2P.json",
+      "languages": [
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "summaries",
+        "articles"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 171.0290174484253
     },
     {
       "task": "SwissJudgementClassification",
       "type": "Classification",
       "score": 0.621128,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwissJudgementClassification.json",
+      "languages": [
+        "deu-Latn",
+        "fra-Latn",
+        "ita-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 3,
+      "score_row_count": 3,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 390.07744455337524
     },
     {
       "task": "T2Reranking",
       "type": "Reranking",
       "score": 0.67827,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/T2Reranking.json",
+      "languages": [
+        "cmn-Hans"
+      ],
+      "eval_splits": [
+        "dev"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 4420.884892463684
     },
     {
       "task": "TempReasonL1",
       "type": "Retrieval",
       "score": 0.33744,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TempReasonL1.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 194.54487013816833
     },
     {
       "task": "ToxicConversationsClassification",
       "type": "Classification",
       "score": 0.909863,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ToxicConversationsClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 72.55191612243652
     },
     {
       "task": "TRECCOVID",
       "type": "Retrieval",
       "score": 0.86957,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TRECCOVID.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 6464.563143491745
     },
     {
       "task": "TswanaNewsClassification",
       "type": "Classification",
       "score": 0.50883,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TswanaNewsClassification.json",
+      "languages": [
+        "tsn-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 92.29477596282959
     },
     {
       "task": "TweetTopicSingleClassification",
       "type": "Classification",
       "score": 0.785588,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TweetTopicSingleClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test_2021"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 36.02719569206238
     },
     {
       "task": "TwitterHjerneRetrieval",
       "type": "Retrieval",
       "score": 0.64334,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TwitterHjerneRetrieval.json",
+      "languages": [
+        "dan-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 4.885781764984131
     },
     {
       "task": "VoyageMMarcoReranking",
       "type": "Reranking",
       "score": 0.65041,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/VoyageMMarcoReranking.json",
+      "languages": [
+        "jpn-Jpan"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 992.7973875999451
     },
     {
       "task": "WikiCitiesClustering",
       "type": "Clustering",
       "score": 0.939103,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikiCitiesClustering.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 217.0903811454773
     },
     {
       "task": "WikiClusteringP2P.v2",
       "type": "Clustering",
       "score": 0.3143725,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikiClusteringP2P.v2.json",
+      "languages": [
+        "bos-Latn",
+        "cat-Latn",
+        "ces-Latn",
+        "dan-Latn",
+        "eus-Latn",
+        "glv-Latn",
+        "ilo-Latn",
+        "kur-Latn",
+        "lav-Latn",
+        "min-Latn",
+        "mlt-Latn",
+        "sco-Latn",
+        "sqi-Latn",
+        "wln-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 14,
+      "score_row_count": 14,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 985.8912365436554
     },
     {
       "task": "WikipediaRerankingMultilingual",
       "type": "Reranking",
       "score": 0.846973125,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikipediaRerankingMultilingual.json",
+      "languages": [
+        "bul-Cyrl",
+        "ben-Beng",
+        "ces-Latn",
+        "dan-Latn",
+        "deu-Latn",
+        "eng-Latn",
+        "fas-Arab",
+        "fin-Latn",
+        "hin-Deva",
+        "ita-Latn",
+        "nld-Latn",
+        "por-Latn",
+        "ron-Latn",
+        "srp-Cyrl",
+        "nor-Latn",
+        "nno-Latn",
+        "nob-Latn",
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 16,
+      "score_row_count": 16,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 5548.942283630371
     },
     {
       "task": "WinoGrande",
       "type": "Retrieval",
       "score": 0.83421,
+      "status": "Completed",
       "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WinoGrande.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
       "evaluation_time_seconds": 75.5790650844574
+    }
+  ],
+  "task_details": [
+    {
+      "task": "BulgarianStoreReviewSentimentClassfication",
+      "type": "Classification",
+      "score": 0.79011,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BulgarianStoreReviewSentimentClassfication.json",
+      "languages": [
+        "bul-Cyrl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 15.779058694839478
+    },
+    {
+      "task": "CzechProductReviewSentimentClassification",
+      "type": "Classification",
+      "score": 0.704785,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CzechProductReviewSentimentClassification.json",
+      "languages": [
+        "ces-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 71.01161432266235
+    },
+    {
+      "task": "GreekLegalCodeClassification",
+      "type": "Classification",
+      "score": 0.5775145,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GreekLegalCodeClassification.json",
+      "languages": [
+        "ell-Grek"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 2032.569123506546
+    },
+    {
+      "task": "DBpediaClassification",
+      "type": "Classification",
+      "score": 0.989453,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/DBpediaClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 82.10091948509216
+    },
+    {
+      "task": "FinancialPhrasebankClassification",
+      "type": "Classification",
+      "score": 0.952164,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinancialPhrasebankClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 44.57137441635132
+    },
+    {
+      "task": "PoemSentimentClassification",
+      "type": "Classification",
+      "score": 0.8320835,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PoemSentimentClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 10.115655422210693
+    },
+    {
+      "task": "ToxicConversationsClassification",
+      "type": "Classification",
+      "score": 0.909863,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ToxicConversationsClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 72.55191612243652
+    },
+    {
+      "task": "TweetTopicSingleClassification",
+      "type": "Classification",
+      "score": 0.785588,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TweetTopicSingleClassification.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test_2021"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 36.02719569206238
+    },
+    {
+      "task": "EstonianValenceClassification",
+      "type": "Classification",
+      "score": 0.586064,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/EstonianValenceClassification.json",
+      "languages": [
+        "est-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 34.32381010055542
+    },
+    {
+      "task": "FilipinoShopeeReviewsClassification",
+      "type": "Classification",
+      "score": 0.432837,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FilipinoShopeeReviewsClassification.json",
+      "languages": [
+        "fil-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 94.467698097229
+    },
+    {
+      "task": "GujaratiNewsClassification",
+      "type": "Classification",
+      "score": 0.871017,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GujaratiNewsClassification.json",
+      "languages": [
+        "guj-Gujr"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 32.045501708984375
+    },
+    {
+      "task": "SentimentAnalysisHindi",
+      "type": "Classification",
+      "score": 0.681697,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SentimentAnalysisHindi.json",
+      "languages": [
+        "hin-Deva"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 48.87894630432129
+    },
+    {
+      "task": "IndonesianIdClickbaitClassification",
+      "type": "Classification",
+      "score": 0.665137,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndonesianIdClickbaitClassification.json",
+      "languages": [
+        "ind-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 41.54520034790039
+    },
+    {
+      "task": "ItaCaseholdClassification",
+      "type": "Classification",
+      "score": 0.804072,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ItaCaseholdClassification.json",
+      "languages": [
+        "ita-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 72.75580096244812
+    },
+    {
+      "task": "KorSarcasmClassification",
+      "type": "Classification",
+      "score": 0.680127,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/KorSarcasmClassification.json",
+      "languages": [
+        "kor-Hang"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 40.64134168624878
+    },
+    {
+      "task": "KurdishSentimentClassification",
+      "type": "Classification",
+      "score": 0.878661,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/KurdishSentimentClassification.json",
+      "languages": [
+        "kur-Arab"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 42.04114055633545
+    },
+    {
+      "task": "MacedonianTweetSentimentClassification",
+      "type": "Classification",
+      "score": 0.666813,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MacedonianTweetSentimentClassification.json",
+      "languages": [
+        "mkd-Cyrl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 26.13809370994568
+    },
+    {
+      "task": "AfriSentiClassification",
+      "type": "Classification",
+      "score": 0.45311341666666666,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AfriSentiClassification.json",
+      "languages": [
+        "amh-Ethi",
+        "arq-Arab",
+        "ary-Arab",
+        "hau-Latn",
+        "ibo-Latn",
+        "kin-Latn",
+        "por-Latn",
+        "pcm-Latn",
+        "swa-Latn",
+        "twi-Latn",
+        "tso-Latn",
+        "yor-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 12,
+      "score_row_count": 12,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 394.49020552635193
+    },
+    {
+      "task": "AmazonCounterfactualClassification",
+      "type": "Classification",
+      "score": 0.925195125,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AmazonCounterfactualClassification.json",
+      "languages": [
+        "eng-Latn",
+        "deu-Latn",
+        "jpn-Jpan"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 4,
+      "score_row_count": 8,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 180.24424052238464
+    },
+    {
+      "task": "CataloniaTweetClassification",
+      "type": "Classification",
+      "score": 0.700388,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CataloniaTweetClassification.json",
+      "languages": [
+        "spa-Latn",
+        "cat-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 2,
+      "score_row_count": 4,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 185.58488607406616
+    },
+    {
+      "task": "CyrillicTurkicLangClassification",
+      "type": "Classification",
+      "score": 0.987402,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CyrillicTurkicLangClassification.json",
+      "languages": [
+        "bak-Cyrl",
+        "chv-Cyrl",
+        "tat-Cyrl",
+        "kir-Cyrl",
+        "rus-Cyrl",
+        "kaz-Cyrl",
+        "tyv-Cyrl",
+        "krc-Cyrl",
+        "sah-Cyrl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 63.1019024848938
+    },
+    {
+      "task": "IndicLangClassification",
+      "type": "Classification",
+      "score": 0.984522,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndicLangClassification.json",
+      "languages": [
+        "asm-Beng",
+        "brx-Deva",
+        "ben-Beng",
+        "doi-Deva",
+        "gom-Deva",
+        "guj-Gujr",
+        "hin-Deva",
+        "kan-Knda",
+        "kas-Arab",
+        "kas-Deva",
+        "mai-Deva",
+        "mal-Mlym",
+        "mar-Deva",
+        "mni-Beng",
+        "mni-Mtei",
+        "npi-Deva",
+        "ory-Orya",
+        "pan-Guru",
+        "san-Deva",
+        "sat-Olck",
+        "snd-Arab",
+        "tam-Taml",
+        "tel-Telu",
+        "urd-Arab"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 874.2772245407104
+    },
+    {
+      "task": "MasakhaNEWSClassification",
+      "type": "Classification",
+      "score": 0.8354708125,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MasakhaNEWSClassification.json",
+      "languages": [
+        "amh-Ethi",
+        "eng-Latn",
+        "fra-Latn",
+        "hau-Latn",
+        "ibo-Latn",
+        "lin-Latn",
+        "lug-Latn",
+        "orm-Ethi",
+        "pcm-Latn",
+        "run-Latn",
+        "sna-Latn",
+        "som-Latn",
+        "swa-Latn",
+        "tir-Ethi",
+        "xho-Latn",
+        "yor-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 16,
+      "score_row_count": 16,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 784.1680624485016
+    },
+    {
+      "task": "MassiveIntentClassification",
+      "type": "Classification",
+      "score": 0.6666616764705883,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MassiveIntentClassification.json",
+      "languages": [
+        "afr-Latn",
+        "amh-Ethi",
+        "ara-Arab",
+        "aze-Latn",
+        "ben-Beng",
+        "cym-Latn",
+        "dan-Latn",
+        "deu-Latn",
+        "ell-Grek",
+        "eng-Latn",
+        "spa-Latn",
+        "fas-Arab",
+        "fin-Latn",
+        "fra-Latn",
+        "heb-Hebr",
+        "hin-Deva",
+        "hun-Latn",
+        "hye-Armn",
+        "ind-Latn",
+        "isl-Latn",
+        "ita-Latn",
+        "jpn-Jpan",
+        "jav-Latn",
+        "kat-Geor",
+        "khm-Khmr",
+        "kan-Knda",
+        "kor-Kore",
+        "lav-Latn",
+        "mal-Mlym",
+        "mon-Cyrl",
+        "msa-Latn",
+        "mya-Mymr",
+        "nob-Latn",
+        "nld-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "ron-Latn",
+        "rus-Cyrl",
+        "slv-Latn",
+        "sqi-Latn",
+        "swe-Latn",
+        "swa-Latn",
+        "tam-Taml",
+        "tel-Telu",
+        "tha-Thai",
+        "tgl-Latn",
+        "tur-Latn",
+        "urd-Arab",
+        "vie-Latn",
+        "cmo-Hans",
+        "cmo-Hant"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 51,
+      "score_row_count": 102,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 10631.702560663223
+    },
+    {
+      "task": "MultiHateClassification",
+      "type": "Classification",
+      "score": 0.6493363636363636,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MultiHateClassification.json",
+      "languages": [
+        "ara-Arab",
+        "cmn-Hans",
+        "eng-Latn",
+        "deu-Latn",
+        "fra-Latn",
+        "hin-Deva",
+        "ita-Latn",
+        "nld-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "spa-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 11,
+      "score_row_count": 11,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 283.3660011291504
+    },
+    {
+      "task": "NordicLangClassification",
+      "type": "Classification",
+      "score": 0.935733,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NordicLangClassification.json",
+      "languages": [
+        "nob-Latn",
+        "nno-Latn",
+        "dan-Latn",
+        "swe-Latn",
+        "isl-Latn",
+        "fao-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 97.85717749595642
+    },
+    {
+      "task": "NusaParagraphEmotionClassification",
+      "type": "Classification",
+      "score": 0.6765434,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NusaParagraphEmotionClassification.json",
+      "languages": [
+        "bbc-Latn",
+        "bew-Latn",
+        "bug-Latn",
+        "jav-Latn",
+        "mad-Latn",
+        "mak-Latn",
+        "min-Latn",
+        "mui-Latn",
+        "rej-Latn",
+        "sun-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 10,
+      "score_row_count": 10,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 453.27334213256836
+    },
+    {
+      "task": "NusaX-senti",
+      "type": "Classification",
+      "score": 0.6655208333333333,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NusaX-senti.json",
+      "languages": [
+        "ace-Latn",
+        "ban-Latn",
+        "bjn-Latn",
+        "bug-Latn",
+        "eng-Latn",
+        "ind-Latn",
+        "jav-Latn",
+        "mad-Latn",
+        "min-Latn",
+        "nij-Latn",
+        "sun-Latn",
+        "bbc-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 12,
+      "score_row_count": 12,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 131.71472597122192
+    },
+    {
+      "task": "ScalaClassification",
+      "type": "Classification",
+      "score": 0.729358,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ScalaClassification.json",
+      "languages": [
+        "dan-Latn",
+        "nob-Latn",
+        "nno-Latn",
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 4,
+      "score_row_count": 4,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 187.18901586532593
+    },
+    {
+      "task": "SwissJudgementClassification",
+      "type": "Classification",
+      "score": 0.621128,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwissJudgementClassification.json",
+      "languages": [
+        "deu-Latn",
+        "fra-Latn",
+        "ita-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 3,
+      "score_row_count": 3,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 390.07744455337524
+    },
+    {
+      "task": "NepaliNewsClassification",
+      "type": "Classification",
+      "score": 0.958105,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NepaliNewsClassification.json",
+      "languages": [
+        "nep-Deva"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 84.09533071517944
+    },
+    {
+      "task": "OdiaNewsClassification",
+      "type": "Classification",
+      "score": 0.953719,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/OdiaNewsClassification.json",
+      "languages": [
+        "ory-Orya"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 56.42018246650696
+    },
+    {
+      "task": "PunjabiNewsClassification",
+      "type": "Classification",
+      "score": 0.755414,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PunjabiNewsClassification.json",
+      "languages": [
+        "pan-Guru"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 20.268821716308594
+    },
+    {
+      "task": "PolEmo2.0-OUT",
+      "type": "Classification",
+      "score": 0.702429,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PolEmo2.0-OUT.json",
+      "languages": [
+        "pol-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 32.421698331832886
+    },
+    {
+      "task": "PAC",
+      "type": "Classification",
+      "score": 0.752853,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PAC.json",
+      "languages": [
+        "pol-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 80.72510290145874
+    },
+    {
+      "task": "SinhalaNewsClassification",
+      "type": "Classification",
+      "score": 0.734033,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SinhalaNewsClassification.json",
+      "languages": [
+        "sin-Sinh"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 91.349276304245
+    },
+    {
+      "task": "CSFDSKMovieReviewSentimentClassification",
+      "type": "Classification",
+      "score": 0.593945,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CSFDSKMovieReviewSentimentClassification.json",
+      "languages": [
+        "slk-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 101.86114001274109
+    },
+    {
+      "task": "SiswatiNewsClassification",
+      "type": "Classification",
+      "score": 0.56,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SiswatiNewsClassification.json",
+      "languages": [
+        "ssw-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 22.30208110809326
+    },
+    {
+      "task": "SlovakMovieReviewSentimentClassification",
+      "type": "Classification",
+      "score": 0.920703,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SlovakMovieReviewSentimentClassification.json",
+      "languages": [
+        "slk-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 71.74456715583801
+    },
+    {
+      "task": "SwahiliNewsClassification",
+      "type": "Classification",
+      "score": 0.592822,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwahiliNewsClassification.json",
+      "languages": [
+        "swa-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 169.9932985305786
+    },
+    {
+      "task": "DalajClassification",
+      "type": "Classification",
+      "score": 0.503378,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/DalajClassification.json",
+      "languages": [
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 23.59722661972046
+    },
+    {
+      "task": "TswanaNewsClassification",
+      "type": "Classification",
+      "score": 0.50883,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TswanaNewsClassification.json",
+      "languages": [
+        "tsn-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 92.29477596282959
+    },
+    {
+      "task": "IsiZuluNewsClassification",
+      "type": "Classification",
+      "score": 0.367819,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IsiZuluNewsClassification.json",
+      "languages": [
+        "zul-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 33.27895641326904
+    },
+    {
+      "task": "WikiCitiesClustering",
+      "type": "Clustering",
+      "score": 0.939103,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikiCitiesClustering.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 217.0903811454773
+    },
+    {
+      "task": "MasakhaNEWSClusteringS2S",
+      "type": "Clustering",
+      "score": 0.518027625,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MasakhaNEWSClusteringS2S.json",
+      "languages": [
+        "amh-Ethi",
+        "eng-Latn",
+        "fra-Latn",
+        "hau-Latn",
+        "ibo-Latn",
+        "lin-Latn",
+        "lug-Latn",
+        "orm-Ethi",
+        "pcm-Latn",
+        "run-Latn",
+        "sna-Latn",
+        "som-Latn",
+        "swa-Latn",
+        "tir-Ethi",
+        "xho-Latn",
+        "yor-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 16,
+      "score_row_count": 16,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 71.9098334312439
+    },
+    {
+      "task": "RomaniBibleClustering",
+      "type": "Clustering",
+      "score": 0.405695,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/RomaniBibleClustering.json",
+      "languages": [
+        "rom-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 33.662997007369995
+    },
+    {
+      "task": "ArXivHierarchicalClusteringP2P",
+      "type": "Clustering",
+      "score": 0.631091,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArXivHierarchicalClusteringP2P.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 8.967823505401611
+    },
+    {
+      "task": "ArXivHierarchicalClusteringS2S",
+      "type": "Clustering",
+      "score": 0.631205,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArXivHierarchicalClusteringS2S.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 6.014223098754883
+    },
+    {
+      "task": "BigPatentClustering.v2",
+      "type": "Clustering",
+      "score": 0.36719,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BigPatentClustering.v2.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 8.479867458343506
+    },
+    {
+      "task": "BiorxivClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.505452,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BiorxivClusteringP2P.v2.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 113.75826334953308
+    },
+    {
+      "task": "MedrxivClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.436536,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MedrxivClusteringP2P.v2.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 91.13843274116516
+    },
+    {
+      "task": "StackExchangeClustering.v2",
+      "type": "Clustering",
+      "score": 0.774981,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackExchangeClustering.v2.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 32.57481503486633
+    },
+    {
+      "task": "AlloProfClusteringS2S.v2",
+      "type": "Clustering",
+      "score": 0.499876,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AlloProfClusteringS2S.v2.json",
+      "languages": [
+        "fra-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 34.03324484825134
+    },
+    {
+      "task": "HALClusteringS2S.v2",
+      "type": "Clustering",
+      "score": 0.300898,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/HALClusteringS2S.v2.json",
+      "languages": [
+        "fra-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 29.77826189994812
+    },
+    {
+      "task": "SIB200ClusteringS2S",
+      "type": "Clustering",
+      "score": 0.462256152284264,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SIB200ClusteringS2S.json",
+      "languages": [
+        "ace-Latn",
+        "acm-Arab",
+        "acq-Arab",
+        "aeb-Arab",
+        "afr-Latn",
+        "ajp-Arab",
+        "aka-Latn",
+        "als-Latn",
+        "amh-Ethi",
+        "apc-Arab",
+        "arb-Latn",
+        "ars-Arab",
+        "ary-Arab",
+        "arz-Arab",
+        "asm-Beng",
+        "ast-Latn",
+        "awa-Deva",
+        "ayr-Latn",
+        "azb-Arab",
+        "azj-Latn",
+        "bak-Cyrl",
+        "bam-Latn",
+        "ban-Latn",
+        "bel-Cyrl",
+        "bem-Latn",
+        "ben-Beng",
+        "bho-Deva",
+        "bjn-Latn",
+        "bod-Tibt",
+        "bos-Latn",
+        "bug-Latn",
+        "bul-Cyrl",
+        "cat-Latn",
+        "ceb-Latn",
+        "ces-Latn",
+        "cjk-Latn",
+        "ckb-Arab",
+        "crh-Latn",
+        "cym-Latn",
+        "dan-Latn",
+        "deu-Latn",
+        "dik-Latn",
+        "dyu-Latn",
+        "dzo-Tibt",
+        "ell-Grek",
+        "eng-Latn",
+        "epo-Latn",
+        "est-Latn",
+        "eus-Latn",
+        "ewe-Latn",
+        "fao-Latn",
+        "fij-Latn",
+        "fin-Latn",
+        "fon-Latn",
+        "fra-Latn",
+        "fur-Latn",
+        "fuv-Latn",
+        "gaz-Latn",
+        "gla-Latn",
+        "gle-Latn",
+        "glg-Latn",
+        "grn-Latn",
+        "guj-Gujr",
+        "hat-Latn",
+        "hau-Latn",
+        "heb-Hebr",
+        "hin-Deva",
+        "hne-Deva",
+        "hrv-Latn",
+        "hun-Latn",
+        "hye-Armn",
+        "ibo-Latn",
+        "ilo-Latn",
+        "ind-Latn",
+        "isl-Latn",
+        "ita-Latn",
+        "jav-Latn",
+        "jpn-Jpan",
+        "kab-Latn",
+        "kac-Latn",
+        "kam-Latn",
+        "kan-Knda",
+        "kas-Deva",
+        "kat-Geor",
+        "kaz-Cyrl",
+        "kbp-Latn",
+        "kea-Latn",
+        "khk-Cyrl",
+        "khm-Khmr",
+        "kik-Latn",
+        "kin-Latn",
+        "kir-Cyrl",
+        "kmb-Latn",
+        "kmr-Latn",
+        "knc-Latn",
+        "kon-Latn",
+        "kor-Hang",
+        "lao-Laoo",
+        "lij-Latn",
+        "lim-Latn",
+        "lin-Latn",
+        "lit-Latn",
+        "lmo-Latn",
+        "ltg-Latn",
+        "ltz-Latn",
+        "lua-Latn",
+        "lug-Latn",
+        "luo-Latn",
+        "lus-Latn",
+        "lvs-Latn",
+        "mag-Deva",
+        "mai-Deva",
+        "mal-Mlym",
+        "mar-Deva",
+        "min-Latn",
+        "mkd-Cyrl",
+        "mlt-Latn",
+        "mni-Beng",
+        "mos-Latn",
+        "mri-Latn",
+        "mya-Mymr",
+        "nld-Latn",
+        "nno-Latn",
+        "nob-Latn",
+        "npi-Deva",
+        "nqo-Nkoo",
+        "nso-Latn",
+        "nus-Latn",
+        "nya-Latn",
+        "oci-Latn",
+        "ory-Orya",
+        "pag-Latn",
+        "pan-Guru",
+        "pap-Latn",
+        "pbt-Arab",
+        "pes-Arab",
+        "plt-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "prs-Arab",
+        "quy-Latn",
+        "ron-Latn",
+        "run-Latn",
+        "rus-Cyrl",
+        "sag-Latn",
+        "san-Deva",
+        "sat-Olck",
+        "scn-Latn",
+        "shn-Mymr",
+        "sin-Sinh",
+        "slk-Latn",
+        "slv-Latn",
+        "smo-Latn",
+        "sna-Latn",
+        "snd-Arab",
+        "som-Latn",
+        "sot-Latn",
+        "spa-Latn",
+        "srd-Latn",
+        "srp-Cyrl",
+        "ssw-Latn",
+        "sun-Latn",
+        "swe-Latn",
+        "swh-Latn",
+        "szl-Latn",
+        "tam-Taml",
+        "taq-Tfng",
+        "tat-Cyrl",
+        "tel-Telu",
+        "tgk-Cyrl",
+        "tgl-Latn",
+        "tha-Thai",
+        "tir-Ethi",
+        "tpi-Latn",
+        "tsn-Latn",
+        "tso-Latn",
+        "tuk-Latn",
+        "tum-Latn",
+        "tur-Latn",
+        "twi-Latn",
+        "tzm-Tfng",
+        "uig-Arab",
+        "ukr-Cyrl",
+        "umb-Latn",
+        "urd-Arab",
+        "uzn-Latn",
+        "vec-Latn",
+        "vie-Latn",
+        "war-Latn",
+        "wol-Latn",
+        "xho-Latn",
+        "ydd-Hebr",
+        "yor-Latn",
+        "yue-Hant",
+        "zho-Hant",
+        "zsm-Latn",
+        "zul-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 197,
+      "score_row_count": 197,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 4092.8778381347656
+    },
+    {
+      "task": "WikiClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.3143725,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikiClusteringP2P.v2.json",
+      "languages": [
+        "bos-Latn",
+        "cat-Latn",
+        "ces-Latn",
+        "dan-Latn",
+        "eus-Latn",
+        "glv-Latn",
+        "ilo-Latn",
+        "kur-Latn",
+        "lav-Latn",
+        "min-Latn",
+        "mlt-Latn",
+        "sco-Latn",
+        "sqi-Latn",
+        "wln-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 14,
+      "score_row_count": 14,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 985.8912365436554
+    },
+    {
+      "task": "PlscClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.727215,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PlscClusteringP2P.v2.json",
+      "languages": [
+        "pol-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 6.78178071975708
+    },
+    {
+      "task": "SwednClusteringP2P",
+      "type": "Clustering",
+      "score": 0.5135045,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwednClusteringP2P.json",
+      "languages": [
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "summaries",
+        "articles"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 171.0290174484253
+    },
+    {
+      "task": "CLSClusteringP2P.v2",
+      "type": "Clustering",
+      "score": 0.596062,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CLSClusteringP2P.v2.json",
+      "languages": [
+        "cmn-Hans"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 57.93615174293518
+    },
+    {
+      "task": "StackOverflowQA",
+      "type": "Retrieval",
+      "score": 0.93288,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackOverflowQA.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 795.3236141204834
+    },
+    {
+      "task": "TwitterHjerneRetrieval",
+      "type": "Retrieval",
+      "score": 0.64334,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TwitterHjerneRetrieval.json",
+      "languages": [
+        "dan-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 4.885781764984131
+    },
+    {
+      "task": "AILAStatutes",
+      "type": "Retrieval",
+      "score": 0.40324,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AILAStatutes.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 6.526744604110718
+    },
+    {
+      "task": "ArguAna",
+      "type": "Retrieval",
+      "score": 0.65063,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArguAna.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 350.817759513855
+    },
+    {
+      "task": "HagridRetrieval",
+      "type": "Retrieval",
+      "score": 0.98841,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/HagridRetrieval.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "dev"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 14.033801078796387
+    },
+    {
+      "task": "LegalBenchCorporateLobbying",
+      "type": "Retrieval",
+      "score": 0.94389,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LegalBenchCorporateLobbying.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 15.344615459442139
+    },
+    {
+      "task": "LEMBPasskeyRetrieval",
+      "type": "Retrieval",
+      "score": 0.3875,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LEMBPasskeyRetrieval.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test_256",
+        "test_512",
+        "test_1024",
+        "test_2048",
+        "test_4096",
+        "test_8192",
+        "test_16384",
+        "test_32768"
+      ],
+      "subset_count": 1,
+      "score_row_count": 8,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 64.60266828536987
+    },
+    {
+      "task": "SCIDOCS",
+      "type": "Retrieval",
+      "score": 0.23577,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SCIDOCS.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 910.2761018276215
+    },
+    {
+      "task": "SpartQA",
+      "type": "Retrieval",
+      "score": 0.84768,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SpartQA.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 123.9427547454834
+    },
+    {
+      "task": "TempReasonL1",
+      "type": "Retrieval",
+      "score": 0.33744,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TempReasonL1.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 194.54487013816833
+    },
+    {
+      "task": "TRECCOVID",
+      "type": "Retrieval",
+      "score": 0.86957,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TRECCOVID.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 6464.563143491745
+    },
+    {
+      "task": "WinoGrande",
+      "type": "Retrieval",
+      "score": 0.83421,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WinoGrande.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 75.5790650844574
+    },
+    {
+      "task": "BelebeleRetrieval",
+      "type": "Retrieval",
+      "score": 0.771113164893617,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BelebeleRetrieval.json",
+      "languages": [
+        "acm-Arab",
+        "eng-Latn",
+        "afr-Latn",
+        "als-Latn",
+        "amh-Ethi",
+        "apc-Arab",
+        "arb-Arab",
+        "arb-Latn",
+        "ars-Arab",
+        "ary-Arab",
+        "arz-Arab",
+        "asm-Beng",
+        "azj-Latn",
+        "bam-Latn",
+        "ben-Beng",
+        "ben-Latn",
+        "bod-Tibt",
+        "bul-Cyrl",
+        "cat-Latn",
+        "ceb-Latn",
+        "ces-Latn",
+        "ckb-Arab",
+        "dan-Latn",
+        "deu-Latn",
+        "ell-Grek",
+        "est-Latn",
+        "eus-Latn",
+        "fin-Latn",
+        "fra-Latn",
+        "fuv-Latn",
+        "gaz-Latn",
+        "grn-Latn",
+        "guj-Gujr",
+        "hat-Latn",
+        "hau-Latn",
+        "heb-Hebr",
+        "hin-Deva",
+        "hin-Latn",
+        "hrv-Latn",
+        "hun-Latn",
+        "hye-Armn",
+        "ibo-Latn",
+        "ilo-Latn",
+        "ind-Latn",
+        "isl-Latn",
+        "ita-Latn",
+        "jav-Latn",
+        "jpn-Jpan",
+        "kac-Latn",
+        "kan-Knda",
+        "kat-Geor",
+        "kaz-Cyrl",
+        "kea-Latn",
+        "khk-Cyrl",
+        "khm-Khmr",
+        "kin-Latn",
+        "kir-Cyrl",
+        "kor-Hang",
+        "lao-Laoo",
+        "lin-Latn",
+        "lit-Latn",
+        "lug-Latn",
+        "luo-Latn",
+        "lvs-Latn",
+        "mal-Mlym",
+        "mar-Deva",
+        "mkd-Cyrl",
+        "mlt-Latn",
+        "mri-Latn",
+        "mya-Mymr",
+        "nld-Latn",
+        "nob-Latn",
+        "npi-Deva",
+        "npi-Latn",
+        "nso-Latn",
+        "nya-Latn",
+        "ory-Orya",
+        "pan-Guru",
+        "pbt-Arab",
+        "pes-Arab",
+        "plt-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "ron-Latn",
+        "rus-Cyrl",
+        "shn-Mymr",
+        "sin-Latn",
+        "sin-Sinh",
+        "slk-Latn",
+        "slv-Latn",
+        "sna-Latn",
+        "snd-Arab",
+        "som-Latn",
+        "sot-Latn",
+        "spa-Latn",
+        "srp-Cyrl",
+        "ssw-Latn",
+        "sun-Latn",
+        "swe-Latn",
+        "swh-Latn",
+        "tam-Taml",
+        "tel-Telu",
+        "tgk-Cyrl",
+        "tgl-Latn",
+        "tha-Thai",
+        "tir-Ethi",
+        "tsn-Latn",
+        "tso-Latn",
+        "tur-Latn",
+        "ukr-Cyrl",
+        "urd-Arab",
+        "urd-Latn",
+        "uzn-Latn",
+        "vie-Latn",
+        "war-Latn",
+        "wol-Latn",
+        "xho-Latn",
+        "yor-Latn",
+        "zho-Hans",
+        "zho-Hant",
+        "zsm-Latn",
+        "zul-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 376,
+      "score_row_count": 376,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 11094.296217918396
+    },
+    {
+      "task": "MLQARetrieval",
+      "type": "Retrieval",
+      "score": 0.722565612244898,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MLQARetrieval.json",
+      "languages": [
+        "ara-Arab",
+        "deu-Latn",
+        "eng-Latn",
+        "spa-Latn",
+        "hin-Deva",
+        "vie-Latn",
+        "zho-Hans"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 49,
+      "score_row_count": 98,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 7857.372741699219
+    },
+    {
+      "task": "StatcanDialogueDatasetRetrieval",
+      "type": "Retrieval",
+      "score": 0.482875,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StatcanDialogueDatasetRetrieval.json",
+      "languages": [
+        "eng-Latn",
+        "fra-Latn"
+      ],
+      "eval_splits": [
+        "dev",
+        "test"
+      ],
+      "subset_count": 2,
+      "score_row_count": 4,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 1579.190021276474
+    },
+    {
+      "task": "CovidRetrieval",
+      "type": "Retrieval",
+      "score": 0.82781,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CovidRetrieval.json",
+      "languages": [
+        "cmn-Hans"
+      ],
+      "eval_splits": [
+        "dev"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 3437.3339474201202
+    },
+    {
+      "task": "AlloprofReranking",
+      "type": "Reranking",
+      "score": 0.7761,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AlloprofReranking.json",
+      "languages": [
+        "fra-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 1581.956624031067
+    },
+    {
+      "task": "VoyageMMarcoReranking",
+      "type": "Reranking",
+      "score": 0.65041,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/VoyageMMarcoReranking.json",
+      "languages": [
+        "jpn-Jpan"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 992.7973875999451
+    },
+    {
+      "task": "WikipediaRerankingMultilingual",
+      "type": "Reranking",
+      "score": 0.846973125,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikipediaRerankingMultilingual.json",
+      "languages": [
+        "bul-Cyrl",
+        "ben-Beng",
+        "ces-Latn",
+        "dan-Latn",
+        "deu-Latn",
+        "eng-Latn",
+        "fas-Arab",
+        "fin-Latn",
+        "hin-Deva",
+        "ita-Latn",
+        "nld-Latn",
+        "por-Latn",
+        "ron-Latn",
+        "srp-Cyrl",
+        "nor-Latn",
+        "nno-Latn",
+        "nob-Latn",
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 16,
+      "score_row_count": 16,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 5548.942283630371
+    },
+    {
+      "task": "RuBQReranking",
+      "type": "Reranking",
+      "score": 0.74562,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/RuBQReranking.json",
+      "languages": [
+        "rus-Cyrl"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 1033.7475006580353
+    },
+    {
+      "task": "T2Reranking",
+      "type": "Reranking",
+      "score": 0.67827,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/T2Reranking.json",
+      "languages": [
+        "cmn-Hans"
+      ],
+      "eval_splits": [
+        "dev"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 4420.884892463684
+    },
+    {
+      "task": "GermanSTSBenchmark",
+      "type": "STS",
+      "score": 0.8568635,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GermanSTSBenchmark.json",
+      "languages": [
+        "deu-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 29.47030282020569
+    },
+    {
+      "task": "SICK-R",
+      "type": "STS",
+      "score": 0.838253,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SICK-R.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 63.07639718055725
+    },
+    {
+      "task": "STS12",
+      "type": "STS",
+      "score": 0.80971,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS12.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 29.18462896347046
+    },
+    {
+      "task": "STS13",
+      "type": "STS",
+      "score": 0.879495,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS13.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 11.901770830154419
+    },
+    {
+      "task": "STS14",
+      "type": "STS",
+      "score": 0.845769,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS14.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 29.734013080596924
+    },
+    {
+      "task": "STS15",
+      "type": "STS",
+      "score": 0.9016,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS15.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 24.84062695503235
+    },
+    {
+      "task": "STSBenchmark",
+      "type": "STS",
+      "score": 0.893267,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSBenchmark.json",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 11.396012544631958
+    },
+    {
+      "task": "FaroeseSTS",
+      "type": "STS",
+      "score": 0.789675,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FaroeseSTS.json",
+      "languages": [
+        "fao-Latn"
+      ],
+      "eval_splits": [
+        "train"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 6.689874172210693
+    },
+    {
+      "task": "FinParaSTS",
+      "type": "STS",
+      "score": 0.2382715,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinParaSTS.json",
+      "languages": [
+        "fin-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 22.787299156188965
+    },
+    {
+      "task": "JSICK",
+      "type": "STS",
+      "score": 0.85844,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/JSICK.json",
+      "languages": [
+        "jpn-Jpan"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 16.15677261352539
+    },
+    {
+      "task": "IndicCrosslingualSTS",
+      "type": "STS",
+      "score": 0.53351625,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndicCrosslingualSTS.json",
+      "languages": [
+        "eng-Latn",
+        "asm-Beng",
+        "ben-Beng",
+        "guj-Gujr",
+        "hin-Deva",
+        "kan-Knda",
+        "mal-Mlym",
+        "mar-Deva",
+        "ory-Orya",
+        "pan-Guru",
+        "tam-Taml",
+        "tel-Telu",
+        "urd-Arab"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 12,
+      "score_row_count": 12,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 103.97966241836548
+    },
+    {
+      "task": "SemRel24STS",
+      "type": "STS",
+      "score": 0.6776510833333333,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SemRel24STS.json",
+      "languages": [
+        "afr-Latn",
+        "amh-Ethi",
+        "arb-Arab",
+        "arq-Arab",
+        "ary-Arab",
+        "eng-Latn",
+        "hau-Latn",
+        "hin-Deva",
+        "ind-Latn",
+        "kin-Latn",
+        "mar-Deva",
+        "tel-Telu"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 12,
+      "score_row_count": 12,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 114.18345856666565
+    },
+    {
+      "task": "STS17",
+      "type": "STS",
+      "score": 0.865266,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS17.json",
+      "languages": [
+        "kor-Hang",
+        "ara-Arab",
+        "eng-Latn",
+        "deu-Latn",
+        "tur-Latn",
+        "spa-Latn",
+        "fra-Latn",
+        "ita-Latn",
+        "nld-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 11,
+      "score_row_count": 11,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 57.14726972579956
+    },
+    {
+      "task": "STS22.v2",
+      "type": "STS",
+      "score": 0.7145253888888888,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS22.v2.json",
+      "languages": [
+        "eng-Latn",
+        "deu-Latn",
+        "spa-Latn",
+        "pol-Latn",
+        "tur-Latn",
+        "ara-Arab",
+        "rus-Cyrl",
+        "cmn-Hans",
+        "fra-Latn",
+        "ita-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 18,
+      "score_row_count": 18,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 476.6939640045166
+    },
+    {
+      "task": "STSES",
+      "type": "STS",
+      "score": 0.790164,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSES.json",
+      "languages": [
+        "spa-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 1,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 3.9816832542419434
+    },
+    {
+      "task": "STSB",
+      "type": "STS",
+      "score": 0.835854,
+      "status": "Completed",
+      "file": "results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSB.json",
+      "languages": [
+        "cmn-Hans"
+      ],
+      "eval_splits": [
+        "validation",
+        "test"
+      ],
+      "subset_count": 1,
+      "score_row_count": 2,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": 22.767951488494873
+    },
+    {
+      "task": "MIRACLRetrievalHardNegatives",
+      "type": "Retrieval",
+      "score": null,
+      "status": "Pending",
+      "file": "",
+      "languages": [
+        "ara-Arab",
+        "ben-Beng",
+        "deu-Latn",
+        "eng-Latn",
+        "spa-Latn",
+        "fas-Arab",
+        "fin-Latn",
+        "fra-Latn",
+        "hin-Deva",
+        "ind-Latn",
+        "jpn-Jpan",
+        "kor-Kore",
+        "rus-Cyrl",
+        "swa-Latn",
+        "tel-Telu",
+        "tha-Thai",
+        "yor-Latn",
+        "zho-Hans"
+      ],
+      "eval_splits": [
+        "dev"
+      ],
+      "subset_count": 0,
+      "score_row_count": 0,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": null
+    },
+    {
+      "task": "WikipediaRetrievalMultilingual",
+      "type": "Retrieval",
+      "score": null,
+      "status": "Pending",
+      "file": "",
+      "languages": [
+        "bul-Cyrl",
+        "ben-Beng",
+        "ces-Latn",
+        "dan-Latn",
+        "deu-Latn",
+        "eng-Latn",
+        "fas-Arab",
+        "fin-Latn",
+        "hin-Deva",
+        "ita-Latn",
+        "nld-Latn",
+        "por-Latn",
+        "ron-Latn",
+        "srp-Cyrl",
+        "nor-Latn",
+        "swe-Latn"
+      ],
+      "eval_splits": [
+        "test"
+      ],
+      "subset_count": 0,
+      "score_row_count": 0,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": null
+    },
+    {
+      "task": "WebLINXCandidatesReranking",
+      "type": "Reranking",
+      "score": null,
+      "status": "Pending",
+      "file": "",
+      "languages": [
+        "eng-Latn"
+      ],
+      "eval_splits": [
+        "validation",
+        "test_iid",
+        "test_cat",
+        "test_geo",
+        "test_vis",
+        "test_web"
+      ],
+      "subset_count": 0,
+      "score_row_count": 0,
+      "reported_test_cases": null,
+      "reported_average_length": null,
+      "evaluation_time_seconds": null
     }
   ],
   "run_status": null,

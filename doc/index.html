@@ -23,6 +23,8 @@
     .condition { padding:17px 0; border-top:1px solid var(--line); } .condition:first-of-type { border-top:0; padding-top:0; } .condition:last-of-type { padding-bottom:0; } .condition-head { display:flex; justify-content:space-between; gap:12px; align-items:center; } .condition-title { font-weight:750; } .badge { border-radius:999px; padding:4px 9px; font-size:11px; font-weight:800; } .badge.running { color:#221608; background:var(--amber); } .badge.partial { color:#10220e; background:var(--lime); } .badge.complete { color:#071b24; background:var(--cyan); } .condition p { color:var(--muted); margin:7px 0 0; font-size:13px; }
     .bar-row { margin:17px 0; } .bar-meta { display:flex; justify-content:space-between; gap:16px; font-size:13px; } .bar-meta span:last-child { color:var(--muted); } .track { height:12px; margin-top:7px; border-radius:99px; background:#15263d; overflow:hidden; } .fill { height:100%; border-radius:inherit; background:linear-gradient(90deg,var(--violet),var(--cyan)); }
     .table-wrap { overflow-x:auto; } table { width:100%; border-collapse:collapse; font-size:13px; } th,td { padding:12px 10px; border-bottom:1px solid var(--line); text-align:left; white-space:nowrap; } th { color:var(--muted); font-size:10px; letter-spacing:.12em; text-transform:uppercase; } td.score { color:var(--lime); font-weight:800; text-align:right; } .pill { color:#b9c8ff; background:rgba(155,140,255,.12); border:1px solid rgba(155,140,255,.22); border-radius:999px; padding:3px 8px; font-size:11px; }
+    .summary-table .summary-row { cursor:pointer; transition:background .15s ease; } .summary-table .summary-row:hover,.summary-table .summary-row:focus { background:rgba(86,214,255,.07); outline:none; } .expand-icon { display:inline-block; width:22px; color:var(--cyan); font-size:17px; vertical-align:-1px; } .expand-button { border:1px solid rgba(86,214,255,.28); border-radius:999px; padding:6px 10px; color:var(--cyan); background:rgba(86,214,255,.08); cursor:pointer; font:inherit; font-size:11px; } .expand-button:hover { background:rgba(86,214,255,.18); }
+    .detail-group { display:none; } .detail-group.open { display:table-row-group; } .detail-table { min-width:1120px; } .detail-table td { vertical-align:top; } .task-cell { min-width:220px; white-space:normal; } .task-cell strong { display:block; line-height:1.35; } .task-cell small { display:block; margin-top:3px; color:var(--muted); font-size:11px; } .wrap-cell { max-width:220px; white-space:normal; line-height:1.35; } .numeric { text-align:right; } .status-dot { display:inline-block; border-radius:999px; padding:3px 8px; font-size:11px; font-weight:750; } .status-dot.completed { color:#0a2011; background:var(--lime); } .status-dot.pending { color:#2a1b08; background:var(--amber); } .muted-cell { color:var(--muted); }
     .footer { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; color:var(--muted); font-size:12px; padding:23px 4px 0; } .note { margin-top:16px; color:var(--muted); font-size:12px; border-left:2px solid var(--amber); padding-left:12px; }
     @media (max-width:850px) { .stats { grid-template-columns:repeat(2,1fr); } .two-col { grid-template-columns:1fr; } .hero { padding:26px; } }
     @media (max-width:520px) { .shell { width:min(100% - 22px,1180px); padding-top:11px; } .stats { grid-template-columns:1fr 1fr; gap:10px; } .stat { padding:14px; min-height:100px; } .stat strong { font-size:20px; } .hero { border-radius:22px; } }
@@ -58,7 +60,7 @@
         <h2>Two test conditions</h2>
         <p class="subtle">The page separates the requested comparison from the verified runtime evidence.</p>
         <div class="condition">
-          <div class="condition-head"><span class="condition-title">Today · current snapshot</span><span class="badge running">STILL RUNNING</span></div>
+          <div class="condition-head"><span class="condition-title">Today · current snapshot</span><span class="badge completed">STILL RUNNING</span></div>
           <p>This is a <b>512-token capped evaluation</b>; the saved configuration verifies <code>max_seq_length=512</code>. Same model and 99-task text-only filter.</p>
         </div>
         <div class="condition">
@@ -94,23 +96,1177 @@
     </section>
 
     <section class="panel" style="margin-top:16px">
-      <h2>Highest completed task scores</h2>
-      <p class="subtle">A compact view of the currently available task files; the full raw snapshot is linked below.</p>
-      <div class="table-wrap"><table><thead><tr><th>Task</th><th>Family</th><th style="text-align:right">Main score</th></tr></thead><tbody><tr><td>DBpediaClassification</td><td><span class="pill">Classification</span></td><td class="score">98.9%</td></tr>
-<tr><td>HagridRetrieval</td><td><span class="pill">Retrieval</span></td><td class="score">98.8%</td></tr>
-<tr><td>CyrillicTurkicLangClassification</td><td><span class="pill">Classification</span></td><td class="score">98.7%</td></tr>
-<tr><td>IndicLangClassification</td><td><span class="pill">Classification</span></td><td class="score">98.5%</td></tr>
-<tr><td>NepaliNewsClassification</td><td><span class="pill">Classification</span></td><td class="score">95.8%</td></tr>
-<tr><td>OdiaNewsClassification</td><td><span class="pill">Classification</span></td><td class="score">95.4%</td></tr>
-<tr><td>FinancialPhrasebankClassification</td><td><span class="pill">Classification</span></td><td class="score">95.2%</td></tr>
-<tr><td>LegalBenchCorporateLobbying</td><td><span class="pill">Retrieval</span></td><td class="score">94.4%</td></tr>
-<tr><td>WikiCitiesClustering</td><td><span class="pill">Clustering</span></td><td class="score">93.9%</td></tr>
-<tr><td>NordicLangClassification</td><td><span class="pill">Classification</span></td><td class="score">93.6%</td></tr>
-<tr><td>StackOverflowQA</td><td><span class="pill">Retrieval</span></td><td class="score">93.3%</td></tr>
-<tr><td>AmazonCounterfactualClassification</td><td><span class="pill">Classification</span></td><td class="score">92.5%</td></tr></tbody></table></div>
+      <h2>Task-type summary</h2>
+      <p class="subtle">Completed/selected is the number of valid task result files. Click any row to expand its tasks below.</p>
+      <div class="table-wrap"><table class="summary-table"><thead><tr><th>Task type</th><th>Done</th><th>Scored</th><th style="text-align:right">Mean score</th><th style="text-align:right">Best score</th><th>Details</th></tr></thead><tbody><tr class="summary-row" tabindex="0" aria-expanded="false" data-target="task-group-classification">
+              <td><span class="expand-icon">＋</span><strong>Classification</strong></td>
+              <td>43/43</td>
+              <td>43</td>
+              <td class="score">73.4%</td>
+              <td class="score">98.9%</td>
+              <td><button type="button" class="expand-button">Show details</button></td>
+            </tr>
+<tr class="summary-row" tabindex="0" aria-expanded="false" data-target="task-group-clustering">
+              <td><span class="expand-icon">＋</span><strong>Clustering</strong></td>
+              <td>16/16</td>
+              <td>16</td>
+              <td class="score">53.9%</td>
+              <td class="score">93.9%</td>
+              <td><button type="button" class="expand-button">Show details</button></td>
+            </tr>
+<tr class="summary-row" tabindex="0" aria-expanded="false" data-target="task-group-reranking">
+              <td><span class="expand-icon">＋</span><strong>Reranking</strong></td>
+              <td>5/6</td>
+              <td>5</td>
+              <td class="score">73.9%</td>
+              <td class="score">84.7%</td>
+              <td><button type="button" class="expand-button">Show details</button></td>
+            </tr>
+<tr class="summary-row" tabindex="0" aria-expanded="false" data-target="task-group-retrieval">
+              <td><span class="expand-icon">＋</span><strong>Retrieval</strong></td>
+              <td>16/18</td>
+              <td>16</td>
+              <td class="score">68.0%</td>
+              <td class="score">98.8%</td>
+              <td><button type="button" class="expand-button">Show details</button></td>
+            </tr>
+<tr class="summary-row" tabindex="0" aria-expanded="false" data-target="task-group-sts">
+              <td><span class="expand-icon">＋</span><strong>STS</strong></td>
+              <td>16/16</td>
+              <td>16</td>
+              <td class="score">77.1%</td>
+              <td class="score">90.2%</td>
+              <td><button type="button" class="expand-button">Show details</button></td>
+            </tr></tbody></table></div>
     </section>
 
-    <footer class="footer"><span>Captured 2026-07-17T14:44:37+00:00</span><span><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json">Open raw summary JSON</a> · <a href="https://github.com/ravisankarg/mteb">View repository</a></span></footer>
+    <section class="panel" style="margin-top:16px">
+      <h2>All tasks · full details</h2>
+      <p class="subtle">Languages and evaluation splits come from MTEB metadata and result rows. Score rows and subsets are reported artifact counts; test-case counts and average lengths are shown only when the result artifact reports them.</p>
+      <div class="table-wrap"><table class="detail-table"><thead><tr><th>Task</th><th style="text-align:right">Main score</th><th>Status</th><th>Languages</th><th>Splits</th><th style="text-align:right">Score rows</th><th style="text-align:right">Subsets</th><th style="text-align:right">Reported cases</th><th style="text-align:right">Avg length</th><th style="text-align:right">Runtime</th></tr></thead><tbody id="task-group-classification" class="detail-group"><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AfriSentiClassification.json">AfriSentiClassification</a></strong><small>Classification</small></td>
+                  <td class="score">45.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">amh-Ethi, arq-Arab, ary-Arab, hau-Latn, ibo-Latn, kin-Latn, por-Latn, pcm-Latn, swa-Latn, twi-Latn, tso-Latn, yor-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">12</td>
+                  <td class="numeric">12</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">6.6m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AmazonCounterfactualClassification.json">AmazonCounterfactualClassification</a></strong><small>Classification</small></td>
+                  <td class="score">92.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn, deu-Latn, jpn-Jpan</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">8</td>
+                  <td class="numeric">4</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">3.0m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BulgarianStoreReviewSentimentClassfication.json">BulgarianStoreReviewSentimentClassfication</a></strong><small>Classification</small></td>
+                  <td class="score">79.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">bul-Cyrl</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">15.8s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CataloniaTweetClassification.json">CataloniaTweetClassification</a></strong><small>Classification</small></td>
+                  <td class="score">70.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">spa-Latn, cat-Latn</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">4</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">3.1m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CSFDSKMovieReviewSentimentClassification.json">CSFDSKMovieReviewSentimentClassification</a></strong><small>Classification</small></td>
+                  <td class="score">59.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">slk-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.7m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CyrillicTurkicLangClassification.json">CyrillicTurkicLangClassification</a></strong><small>Classification</small></td>
+                  <td class="score">98.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">bak-Cyrl, chv-Cyrl, tat-Cyrl, kir-Cyrl, rus-Cyrl, kaz-Cyrl, tyv-Cyrl, krc-Cyrl, sah-Cyrl</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.1m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CzechProductReviewSentimentClassification.json">CzechProductReviewSentimentClassification</a></strong><small>Classification</small></td>
+                  <td class="score">70.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ces-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/DalajClassification.json">DalajClassification</a></strong><small>Classification</small></td>
+                  <td class="score">50.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">swe-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">23.6s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/DBpediaClassification.json">DBpediaClassification</a></strong><small>Classification</small></td>
+                  <td class="score">98.9%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.4m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/EstonianValenceClassification.json">EstonianValenceClassification</a></strong><small>Classification</small></td>
+                  <td class="score">58.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">est-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">34.3s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FilipinoShopeeReviewsClassification.json">FilipinoShopeeReviewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">43.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">fil-Latn</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.6m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinancialPhrasebankClassification.json">FinancialPhrasebankClassification</a></strong><small>Classification</small></td>
+                  <td class="score">95.2%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">44.6s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GreekLegalCodeClassification.json">GreekLegalCodeClassification</a></strong><small>Classification</small></td>
+                  <td class="score">57.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ell-Grek</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">33.9m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GujaratiNewsClassification.json">GujaratiNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">87.1%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">guj-Gujr</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">32.0s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndicLangClassification.json">IndicLangClassification</a></strong><small>Classification</small></td>
+                  <td class="score">98.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">asm-Beng, brx-Deva, ben-Beng, doi-Deva, gom-Deva, guj-Gujr, hin-Deva, kan-Knda, kas-Arab, kas-Deva, mai-Deva, mal-Mlym, mar-Deva, mni-Beng, mni-Mtei, npi-Deva, ory-Orya, pan-Guru, san-Deva, sat-Olck, snd-Arab, tam-Taml, tel-Telu, urd-Arab</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">14.6m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndonesianIdClickbaitClassification.json">IndonesianIdClickbaitClassification</a></strong><small>Classification</small></td>
+                  <td class="score">66.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ind-Latn</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">41.5s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IsiZuluNewsClassification.json">IsiZuluNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">36.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">zul-Latn</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">33.3s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ItaCaseholdClassification.json">ItaCaseholdClassification</a></strong><small>Classification</small></td>
+                  <td class="score">80.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ita-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/KorSarcasmClassification.json">KorSarcasmClassification</a></strong><small>Classification</small></td>
+                  <td class="score">68.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">kor-Hang</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">40.6s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/KurdishSentimentClassification.json">KurdishSentimentClassification</a></strong><small>Classification</small></td>
+                  <td class="score">87.9%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">kur-Arab</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">42.0s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MacedonianTweetSentimentClassification.json">MacedonianTweetSentimentClassification</a></strong><small>Classification</small></td>
+                  <td class="score">66.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">mkd-Cyrl</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">26.1s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MasakhaNEWSClassification.json">MasakhaNEWSClassification</a></strong><small>Classification</small></td>
+                  <td class="score">83.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">amh-Ethi, eng-Latn, fra-Latn, hau-Latn, ibo-Latn, lin-Latn, lug-Latn, orm-Ethi, pcm-Latn, run-Latn, sna-Latn, som-Latn, swa-Latn, tir-Ethi, xho-Latn, yor-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">16</td>
+                  <td class="numeric">16</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">13.1m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MassiveIntentClassification.json">MassiveIntentClassification</a></strong><small>Classification</small></td>
+                  <td class="score">66.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">afr-Latn, amh-Ethi, ara-Arab, aze-Latn, ben-Beng, cym-Latn, dan-Latn, deu-Latn, ell-Grek, eng-Latn, spa-Latn, fas-Arab, fin-Latn, fra-Latn, heb-Hebr, hin-Deva, hun-Latn, hye-Armn, ind-Latn, isl-Latn, ita-Latn, jpn-Jpan, jav-Latn, kat-Geor, khm-Khmr, kan-Knda, kor-Kore, lav-Latn, mal-Mlym, mon-Cyrl, msa-Latn, mya-Mymr, nob-Latn, nld-Latn, pol-Latn, por-Latn, ron-Latn, rus-Cyrl, slv-Latn, sqi-Latn, swe-Latn, swa-Latn, tam-Taml, tel-Telu, tha-Thai, tgl-Latn, tur-Latn, urd-Arab, vie-Latn, cmo-Hans, cmo-Hant</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">102</td>
+                  <td class="numeric">51</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">3.0h</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MultiHateClassification.json">MultiHateClassification</a></strong><small>Classification</small></td>
+                  <td class="score">64.9%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ara-Arab, cmn-Hans, eng-Latn, deu-Latn, fra-Latn, hin-Deva, ita-Latn, nld-Latn, pol-Latn, por-Latn, spa-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">11</td>
+                  <td class="numeric">11</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">4.7m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NepaliNewsClassification.json">NepaliNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">95.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">nep-Deva</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.4m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NordicLangClassification.json">NordicLangClassification</a></strong><small>Classification</small></td>
+                  <td class="score">93.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">nob-Latn, nno-Latn, dan-Latn, swe-Latn, isl-Latn, fao-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.6m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NusaParagraphEmotionClassification.json">NusaParagraphEmotionClassification</a></strong><small>Classification</small></td>
+                  <td class="score">67.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">bbc-Latn, bew-Latn, bug-Latn, jav-Latn, mad-Latn, mak-Latn, min-Latn, mui-Latn, rej-Latn, sun-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">10</td>
+                  <td class="numeric">10</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">7.6m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/NusaX-senti.json">NusaX-senti</a></strong><small>Classification</small></td>
+                  <td class="score">66.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ace-Latn, ban-Latn, bjn-Latn, bug-Latn, eng-Latn, ind-Latn, jav-Latn, mad-Latn, min-Latn, nij-Latn, sun-Latn, bbc-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">12</td>
+                  <td class="numeric">12</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">2.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/OdiaNewsClassification.json">OdiaNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">95.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ory-Orya</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">56.4s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PAC.json">PAC</a></strong><small>Classification</small></td>
+                  <td class="score">75.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">pol-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.3m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PoemSentimentClassification.json">PoemSentimentClassification</a></strong><small>Classification</small></td>
+                  <td class="score">83.2%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">10.1s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PolEmo2.0-OUT.json">PolEmo2.0-OUT</a></strong><small>Classification</small></td>
+                  <td class="score">70.2%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">pol-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">32.4s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PunjabiNewsClassification.json">PunjabiNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">75.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">pan-Guru</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">20.3s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ScalaClassification.json">ScalaClassification</a></strong><small>Classification</small></td>
+                  <td class="score">72.9%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">dan-Latn, nob-Latn, nno-Latn, swe-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">4</td>
+                  <td class="numeric">4</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">3.1m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SentimentAnalysisHindi.json">SentimentAnalysisHindi</a></strong><small>Classification</small></td>
+                  <td class="score">68.2%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">hin-Deva</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">48.9s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SinhalaNewsClassification.json">SinhalaNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">73.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">sin-Sinh</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.5m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SiswatiNewsClassification.json">SiswatiNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">56.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ssw-Latn</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">22.3s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SlovakMovieReviewSentimentClassification.json">SlovakMovieReviewSentimentClassification</a></strong><small>Classification</small></td>
+                  <td class="score">92.1%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">slk-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwahiliNewsClassification.json">SwahiliNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">59.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">swa-Latn</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">2.8m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwissJudgementClassification.json">SwissJudgementClassification</a></strong><small>Classification</small></td>
+                  <td class="score">62.1%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">deu-Latn, fra-Latn, ita-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">3</td>
+                  <td class="numeric">3</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">6.5m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ToxicConversationsClassification.json">ToxicConversationsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">91.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TswanaNewsClassification.json">TswanaNewsClassification</a></strong><small>Classification</small></td>
+                  <td class="score">50.9%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">tsn-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.5m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TweetTopicSingleClassification.json">TweetTopicSingleClassification</a></strong><small>Classification</small></td>
+                  <td class="score">78.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test_2021</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">36.0s</td>
+                </tr></tbody>
+<tbody id="task-group-clustering" class="detail-group"><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AlloProfClusteringS2S.v2.json">AlloProfClusteringS2S.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">50.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">fra-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">34.0s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArXivHierarchicalClusteringP2P.json">ArXivHierarchicalClusteringP2P</a></strong><small>Clustering</small></td>
+                  <td class="score">63.1%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">9.0s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArXivHierarchicalClusteringS2S.json">ArXivHierarchicalClusteringS2S</a></strong><small>Clustering</small></td>
+                  <td class="score">63.1%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">6.0s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BigPatentClustering.v2.json">BigPatentClustering.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">36.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">8.5s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BiorxivClusteringP2P.v2.json">BiorxivClusteringP2P.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">50.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.9m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CLSClusteringP2P.v2.json">CLSClusteringP2P.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">59.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">cmn-Hans</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">57.9s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/HALClusteringS2S.v2.json">HALClusteringS2S.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">30.1%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">fra-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">29.8s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MasakhaNEWSClusteringS2S.json">MasakhaNEWSClusteringS2S</a></strong><small>Clustering</small></td>
+                  <td class="score">51.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">amh-Ethi, eng-Latn, fra-Latn, hau-Latn, ibo-Latn, lin-Latn, lug-Latn, orm-Ethi, pcm-Latn, run-Latn, sna-Latn, som-Latn, swa-Latn, tir-Ethi, xho-Latn, yor-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">16</td>
+                  <td class="numeric">16</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MedrxivClusteringP2P.v2.json">MedrxivClusteringP2P.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">43.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.5m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/PlscClusteringP2P.v2.json">PlscClusteringP2P.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">72.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">pol-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">6.8s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/RomaniBibleClustering.json">RomaniBibleClustering</a></strong><small>Clustering</small></td>
+                  <td class="score">40.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">rom-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">33.7s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SIB200ClusteringS2S.json">SIB200ClusteringS2S</a></strong><small>Clustering</small></td>
+                  <td class="score">46.2%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ace-Latn, acm-Arab, acq-Arab, aeb-Arab, afr-Latn, ajp-Arab, aka-Latn, als-Latn, amh-Ethi, apc-Arab, arb-Latn, ars-Arab, ary-Arab, arz-Arab, asm-Beng, ast-Latn, awa-Deva, ayr-Latn, azb-Arab, azj-Latn, bak-Cyrl, bam-Latn, ban-Latn, bel-Cyrl, bem-Latn, ben-Beng, bho-Deva, bjn-Latn, bod-Tibt, bos-Latn, bug-Latn, bul-Cyrl, cat-Latn, ceb-Latn, ces-Latn, cjk-Latn, ckb-Arab, crh-Latn, cym-Latn, dan-Latn, deu-Latn, dik-Latn, dyu-Latn, dzo-Tibt, ell-Grek, eng-Latn, epo-Latn, est-Latn, eus-Latn, ewe-Latn, fao-Latn, fij-Latn, fin-Latn, fon-Latn, fra-Latn, fur-Latn, fuv-Latn, gaz-Latn, gla-Latn, gle-Latn, glg-Latn, grn-Latn, guj-Gujr, hat-Latn, hau-Latn, heb-Hebr, hin-Deva, hne-Deva, hrv-Latn, hun-Latn, hye-Armn, ibo-Latn, ilo-Latn, ind-Latn, isl-Latn, ita-Latn, jav-Latn, jpn-Jpan, kab-Latn, kac-Latn, kam-Latn, kan-Knda, kas-Deva, kat-Geor, kaz-Cyrl, kbp-Latn, kea-Latn, khk-Cyrl, khm-Khmr, kik-Latn, kin-Latn, kir-Cyrl, kmb-Latn, kmr-Latn, knc-Latn, kon-Latn, kor-Hang, lao-Laoo, lij-Latn, lim-Latn, lin-Latn, lit-Latn, lmo-Latn, ltg-Latn, ltz-Latn, lua-Latn, lug-Latn, luo-Latn, lus-Latn, lvs-Latn, mag-Deva, mai-Deva, mal-Mlym, mar-Deva, min-Latn, mkd-Cyrl, mlt-Latn, mni-Beng, mos-Latn, mri-Latn, mya-Mymr, nld-Latn, nno-Latn, nob-Latn, npi-Deva, nqo-Nkoo, nso-Latn, nus-Latn, nya-Latn, oci-Latn, ory-Orya, pag-Latn, pan-Guru, pap-Latn, pbt-Arab, pes-Arab, plt-Latn, pol-Latn, por-Latn, prs-Arab, quy-Latn, ron-Latn, run-Latn, rus-Cyrl, sag-Latn, san-Deva, sat-Olck, scn-Latn, shn-Mymr, sin-Sinh, slk-Latn, slv-Latn, smo-Latn, sna-Latn, snd-Arab, som-Latn, sot-Latn, spa-Latn, srd-Latn, srp-Cyrl, ssw-Latn, sun-Latn, swe-Latn, swh-Latn, szl-Latn, tam-Taml, taq-Tfng, tat-Cyrl, tel-Telu, tgk-Cyrl, tgl-Latn, tha-Thai, tir-Ethi, tpi-Latn, tsn-Latn, tso-Latn, tuk-Latn, tum-Latn, tur-Latn, twi-Latn, tzm-Tfng, uig-Arab, ukr-Cyrl, umb-Latn, urd-Arab, uzn-Latn, vec-Latn, vie-Latn, war-Latn, wol-Latn, xho-Latn, ydd-Hebr, yor-Latn, yue-Hant, zho-Hant, zsm-Latn, zul-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">197</td>
+                  <td class="numeric">197</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.1h</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackExchangeClustering.v2.json">StackExchangeClustering.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">77.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">32.6s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SwednClusteringP2P.json">SwednClusteringP2P</a></strong><small>Clustering</small></td>
+                  <td class="score">51.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">swe-Latn</td>
+                  <td class="wrap-cell">summaries, articles</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">2.9m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikiCitiesClustering.json">WikiCitiesClustering</a></strong><small>Clustering</small></td>
+                  <td class="score">93.9%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">3.6m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikiClusteringP2P.v2.json">WikiClusteringP2P.v2</a></strong><small>Clustering</small></td>
+                  <td class="score">31.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">bos-Latn, cat-Latn, ces-Latn, dan-Latn, eus-Latn, glv-Latn, ilo-Latn, kur-Latn, lav-Latn, min-Latn, mlt-Latn, sco-Latn, sqi-Latn, wln-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">14</td>
+                  <td class="numeric">14</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">16.4m</td>
+                </tr></tbody>
+<tbody id="task-group-reranking" class="detail-group"><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AlloprofReranking.json">AlloprofReranking</a></strong><small>Reranking</small></td>
+                  <td class="score">77.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">fra-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">26.4m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/RuBQReranking.json">RuBQReranking</a></strong><small>Reranking</small></td>
+                  <td class="score">74.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">rus-Cyrl</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">17.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/T2Reranking.json">T2Reranking</a></strong><small>Reranking</small></td>
+                  <td class="score">67.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">cmn-Hans</td>
+                  <td class="wrap-cell">dev</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.2h</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/VoyageMMarcoReranking.json">VoyageMMarcoReranking</a></strong><small>Reranking</small></td>
+                  <td class="score">65.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">jpn-Jpan</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">16.5m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong>WebLINXCandidatesReranking</strong><small>Reranking</small></td>
+                  <td class="score">—</td>
+                  <td><span class="status-dot pending">Pending</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">validation, test_iid, test_cat, test_geo, test_vis, test_web</td>
+                  <td class="numeric">0</td>
+                  <td class="numeric">0</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">—</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WikipediaRerankingMultilingual.json">WikipediaRerankingMultilingual</a></strong><small>Reranking</small></td>
+                  <td class="score">84.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">bul-Cyrl, ben-Beng, ces-Latn, dan-Latn, deu-Latn, eng-Latn, fas-Arab, fin-Latn, hin-Deva, ita-Latn, nld-Latn, por-Latn, ron-Latn, srp-Cyrl, nor-Latn, nno-Latn, nob-Latn, swe-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">16</td>
+                  <td class="numeric">16</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.5h</td>
+                </tr></tbody>
+<tbody id="task-group-retrieval" class="detail-group"><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/AILAStatutes.json">AILAStatutes</a></strong><small>Retrieval</small></td>
+                  <td class="score">40.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">6.5s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/ArguAna.json">ArguAna</a></strong><small>Retrieval</small></td>
+                  <td class="score">65.1%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">5.8m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/BelebeleRetrieval.json">BelebeleRetrieval</a></strong><small>Retrieval</small></td>
+                  <td class="score">77.1%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">acm-Arab, eng-Latn, afr-Latn, als-Latn, amh-Ethi, apc-Arab, arb-Arab, arb-Latn, ars-Arab, ary-Arab, arz-Arab, asm-Beng, azj-Latn, bam-Latn, ben-Beng, ben-Latn, bod-Tibt, bul-Cyrl, cat-Latn, ceb-Latn, ces-Latn, ckb-Arab, dan-Latn, deu-Latn, ell-Grek, est-Latn, eus-Latn, fin-Latn, fra-Latn, fuv-Latn, gaz-Latn, grn-Latn, guj-Gujr, hat-Latn, hau-Latn, heb-Hebr, hin-Deva, hin-Latn, hrv-Latn, hun-Latn, hye-Armn, ibo-Latn, ilo-Latn, ind-Latn, isl-Latn, ita-Latn, jav-Latn, jpn-Jpan, kac-Latn, kan-Knda, kat-Geor, kaz-Cyrl, kea-Latn, khk-Cyrl, khm-Khmr, kin-Latn, kir-Cyrl, kor-Hang, lao-Laoo, lin-Latn, lit-Latn, lug-Latn, luo-Latn, lvs-Latn, mal-Mlym, mar-Deva, mkd-Cyrl, mlt-Latn, mri-Latn, mya-Mymr, nld-Latn, nob-Latn, npi-Deva, npi-Latn, nso-Latn, nya-Latn, ory-Orya, pan-Guru, pbt-Arab, pes-Arab, plt-Latn, pol-Latn, por-Latn, ron-Latn, rus-Cyrl, shn-Mymr, sin-Latn, sin-Sinh, slk-Latn, slv-Latn, sna-Latn, snd-Arab, som-Latn, sot-Latn, spa-Latn, srp-Cyrl, ssw-Latn, sun-Latn, swe-Latn, swh-Latn, tam-Taml, tel-Telu, tgk-Cyrl, tgl-Latn, tha-Thai, tir-Ethi, tsn-Latn, tso-Latn, tur-Latn, ukr-Cyrl, urd-Arab, urd-Latn, uzn-Latn, vie-Latn, war-Latn, wol-Latn, xho-Latn, yor-Latn, zho-Hans, zho-Hant, zsm-Latn, zul-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">376</td>
+                  <td class="numeric">376</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">3.1h</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/CovidRetrieval.json">CovidRetrieval</a></strong><small>Retrieval</small></td>
+                  <td class="score">82.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">cmn-Hans</td>
+                  <td class="wrap-cell">dev</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">57.3m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/HagridRetrieval.json">HagridRetrieval</a></strong><small>Retrieval</small></td>
+                  <td class="score">98.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">dev</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">14.0s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LegalBenchCorporateLobbying.json">LegalBenchCorporateLobbying</a></strong><small>Retrieval</small></td>
+                  <td class="score">94.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">15.3s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/LEMBPasskeyRetrieval.json">LEMBPasskeyRetrieval</a></strong><small>Retrieval</small></td>
+                  <td class="score">38.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test_256, test_512, test_1024, test_2048, test_4096, test_8192, test_16384, test_32768</td>
+                  <td class="numeric">8</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.1m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong>MIRACLRetrievalHardNegatives</strong><small>Retrieval</small></td>
+                  <td class="score">—</td>
+                  <td><span class="status-dot pending">Pending</span></td>
+                  <td class="wrap-cell">ara-Arab, ben-Beng, deu-Latn, eng-Latn, spa-Latn, fas-Arab, fin-Latn, fra-Latn, hin-Deva, ind-Latn, jpn-Jpan, kor-Kore, rus-Cyrl, swa-Latn, tel-Telu, tha-Thai, yor-Latn, zho-Hans</td>
+                  <td class="wrap-cell">dev</td>
+                  <td class="numeric">0</td>
+                  <td class="numeric">0</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">—</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MLQARetrieval.json">MLQARetrieval</a></strong><small>Retrieval</small></td>
+                  <td class="score">72.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">ara-Arab, deu-Latn, eng-Latn, spa-Latn, hin-Deva, vie-Latn, zho-Hans</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">98</td>
+                  <td class="numeric">49</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">2.2h</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SCIDOCS.json">SCIDOCS</a></strong><small>Retrieval</small></td>
+                  <td class="score">23.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">15.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SpartQA.json">SpartQA</a></strong><small>Retrieval</small></td>
+                  <td class="score">84.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">2.1m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StackOverflowQA.json">StackOverflowQA</a></strong><small>Retrieval</small></td>
+                  <td class="score">93.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">13.3m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/StatcanDialogueDatasetRetrieval.json">StatcanDialogueDatasetRetrieval</a></strong><small>Retrieval</small></td>
+                  <td class="score">48.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn, fra-Latn</td>
+                  <td class="wrap-cell">dev, test</td>
+                  <td class="numeric">4</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">26.3m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TempReasonL1.json">TempReasonL1</a></strong><small>Retrieval</small></td>
+                  <td class="score">33.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">3.2m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TRECCOVID.json">TRECCOVID</a></strong><small>Retrieval</small></td>
+                  <td class="score">87.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.8h</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/TwitterHjerneRetrieval.json">TwitterHjerneRetrieval</a></strong><small>Retrieval</small></td>
+                  <td class="score">64.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">dan-Latn</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">4.9s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong>WikipediaRetrievalMultilingual</strong><small>Retrieval</small></td>
+                  <td class="score">—</td>
+                  <td><span class="status-dot pending">Pending</span></td>
+                  <td class="wrap-cell">bul-Cyrl, ben-Beng, ces-Latn, dan-Latn, deu-Latn, eng-Latn, fas-Arab, fin-Latn, hin-Deva, ita-Latn, nld-Latn, por-Latn, ron-Latn, srp-Cyrl, nor-Latn, swe-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">0</td>
+                  <td class="numeric">0</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">—</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/WinoGrande.json">WinoGrande</a></strong><small>Retrieval</small></td>
+                  <td class="score">83.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.3m</td>
+                </tr></tbody>
+<tbody id="task-group-sts" class="detail-group"><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FaroeseSTS.json">FaroeseSTS</a></strong><small>STS</small></td>
+                  <td class="score">79.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">fao-Latn</td>
+                  <td class="wrap-cell">train</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">6.7s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/FinParaSTS.json">FinParaSTS</a></strong><small>STS</small></td>
+                  <td class="score">23.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">fin-Latn</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">22.8s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GermanSTSBenchmark.json">GermanSTSBenchmark</a></strong><small>STS</small></td>
+                  <td class="score">85.7%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">deu-Latn</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">29.5s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/IndicCrosslingualSTS.json">IndicCrosslingualSTS</a></strong><small>STS</small></td>
+                  <td class="score">53.4%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn, asm-Beng, ben-Beng, guj-Gujr, hin-Deva, kan-Knda, mal-Mlym, mar-Deva, ory-Orya, pan-Guru, tam-Taml, tel-Telu, urd-Arab</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">12</td>
+                  <td class="numeric">12</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.7m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/JSICK.json">JSICK</a></strong><small>STS</small></td>
+                  <td class="score">85.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">jpn-Jpan</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">16.2s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SemRel24STS.json">SemRel24STS</a></strong><small>STS</small></td>
+                  <td class="score">67.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">afr-Latn, amh-Ethi, arb-Arab, arq-Arab, ary-Arab, eng-Latn, hau-Latn, hin-Deva, ind-Latn, kin-Latn, mar-Deva, tel-Telu</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">12</td>
+                  <td class="numeric">12</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.9m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/SICK-R.json">SICK-R</a></strong><small>STS</small></td>
+                  <td class="score">83.8%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">1.1m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS12.json">STS12</a></strong><small>STS</small></td>
+                  <td class="score">81.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">29.2s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS13.json">STS13</a></strong><small>STS</small></td>
+                  <td class="score">87.9%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">11.9s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS14.json">STS14</a></strong><small>STS</small></td>
+                  <td class="score">84.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">29.7s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS15.json">STS15</a></strong><small>STS</small></td>
+                  <td class="score">90.2%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">24.8s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS17.json">STS17</a></strong><small>STS</small></td>
+                  <td class="score">86.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">kor-Hang, ara-Arab, eng-Latn, deu-Latn, tur-Latn, spa-Latn, fra-Latn, ita-Latn, nld-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">11</td>
+                  <td class="numeric">11</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">57.1s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STS22.v2.json">STS22.v2</a></strong><small>STS</small></td>
+                  <td class="score">71.5%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn, deu-Latn, spa-Latn, pol-Latn, tur-Latn, ara-Arab, rus-Cyrl, cmn-Hans, fra-Latn, ita-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">18</td>
+                  <td class="numeric">18</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">7.9m</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSB.json">STSB</a></strong><small>STS</small></td>
+                  <td class="score">83.6%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">cmn-Hans</td>
+                  <td class="wrap-cell">validation, test</td>
+                  <td class="numeric">2</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">22.8s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSBenchmark.json">STSBenchmark</a></strong><small>STS</small></td>
+                  <td class="score">89.3%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">eng-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">11.4s</td>
+                </tr><tr>
+                  <td class="task-cell"><strong><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/STSES.json">STSES</a></strong><small>STS</small></td>
+                  <td class="score">79.0%</td>
+                  <td><span class="status-dot completed">Completed</span></td>
+                  <td class="wrap-cell">spa-Latn</td>
+                  <td class="wrap-cell">test</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">1</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">Not reported</td>
+                  <td class="numeric">4.0s</td>
+                </tr></tbody></table></div>
+      <p class="note">“Reported cases” and “Avg length” are intentionally not inferred from score-row counts. MTEB task result JSONs do not expose a common case-count or length field for every task.</p>
+    </section>
+
+    <footer class="footer"><span>Captured 2026-07-17T15:20:54+00:00</span><span><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json">Open raw summary JSON</a> · <a href="https://github.com/ravisankarg/mteb">View repository</a></span></footer>
   </main>
+  <script>
+    (() => {
+      function toggle(row) {
+        const group = document.getElementById(row.dataset.target);
+        if (!group) return;
+        const open = !group.classList.contains('open');
+        group.classList.toggle('open', open);
+        row.setAttribute('aria-expanded', String(open));
+        const icon = row.querySelector('.expand-icon');
+        if (icon) icon.textContent = open ? '－' : '＋';
+        const button = row.querySelector('.expand-button');
+        if (button) button.textContent = open ? 'Hide details' : 'Show details';
+      }
+      document.querySelectorAll('.summary-row').forEach((row) => {
+        row.addEventListener('click', (event) => {
+          if (!event.target.closest('a')) toggle(row);
+        });
+        row.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            toggle(row);
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

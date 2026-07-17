@@ -28,7 +28,7 @@ Here is a visual comparison of various embedding models based on their benchmark
 
 This section is a timestamped local snapshot for [`microsoft/harrier-oss-v1-0.6b`](https://huggingface.co/microsoft/harrier-oss-v1-0.6b) on `MTEB(Multilingual, v2)`. It keeps only text-modality tasks in Classification, Clustering, Reranking, Retrieval, and STS: **96/99** selected tasks were available when this update was captured. The snapshot is published even when the evaluator is incomplete.
 
-**Captured:** `2026-07-17T14:44:37+00:00` · **Status:** **Still running** · **Overall mean task main score:** **69.9%** · **Raw artifacts:** [`summary.json`](results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json)
+**Captured:** `2026-07-17T15:20:54+00:00` · **Status:** **Still running** · **Overall mean task main score:** **69.9%** · **Raw artifacts:** [`summary.json`](results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json)
 
 ### Result table
 
