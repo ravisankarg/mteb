@@ -28,7 +28,7 @@ Here is a visual comparison of various embedding models based on their benchmark
 
 This section is a timestamped local snapshot for [`microsoft/harrier-oss-v1-0.6b`](https://huggingface.co/microsoft/harrier-oss-v1-0.6b) on `MTEB(Multilingual, v2)`. It keeps only text-modality tasks in Classification, Clustering, Reranking, Retrieval, and STS: **96/99** selected tasks were available when this update was captured. The snapshot is published even when the evaluator is incomplete.
 
-**Captured:** `2026-07-17T14:40:07+00:00` · **Status:** **Still running** · **Overall mean task main score:** **69.9%** · **Raw artifacts:** [`summary.json`](results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json)
+**Captured:** `2026-07-17T14:44:37+00:00` · **Status:** **Still running** · **Overall mean task main score:** **69.9%** · **Raw artifacts:** [`summary.json`](results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json)
 
 ### Result table
 
@@ -46,7 +46,7 @@ Scores below are the unweighted mean of each finite MTEB `main_score` available 
 
 | Condition | Verified setting | Scope | State |
 | :--- | :--- | :--- | :--- |
-| Today's local run | User-described as **full sequence length**; saved runtime config verifies `max_seq_length=512` | Same 99 selected text-only tasks | Still running |
+| Today's local run | **512-token capped evaluation**; saved runtime config verifies `max_seq_length=512` | Same 99 selected text-only tasks | Still running |
 | Next comparison | Same model and same task filter with `max_seq_length=512` | 43 Classification · 16 Clustering · 6 Reranking · 18 Retrieval · 16 STS | Planned |
 
 The saved `run_config.json` is the source of truth for the current run; this page does not label it as a 32,768-token full-context run unless that setting is present in the artifact.

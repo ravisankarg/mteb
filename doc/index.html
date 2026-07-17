@@ -59,13 +59,13 @@
         <p class="subtle">The page separates the requested comparison from the verified runtime evidence.</p>
         <div class="condition">
           <div class="condition-head"><span class="condition-title">Today · current snapshot</span><span class="badge running">STILL RUNNING</span></div>
-          <p>User-described as <b>full sequence length</b>; the saved configuration verifies <code>max_seq_length=512</code>. Same model and 99-task text-only filter.</p>
+          <p>This is a <b>512-token capped evaluation</b>; the saved configuration verifies <code>max_seq_length=512</code>. Same model and 99-task text-only filter.</p>
         </div>
         <div class="condition">
           <div class="condition-head"><span class="condition-title">Next · planned comparison</span><span class="badge partial">PLANNED</span></div>
           <p>Same Harrier 0.6B model and task filter with <code>max_seq_length=512</code>.</p>
         </div>
-        <p class="note">The artifact is the source of truth. This dashboard does not call the current run a 32,768-token full-context evaluation unless the saved config records that value.</p>
+        <p class="note">The artifact is the source of truth. This dashboard explicitly reports the verified 512-token cap and does not describe this run as full-context.</p>
       </div>
       <div class="panel">
         <h2>Mean score by family</h2>
@@ -110,7 +110,7 @@
 <tr><td>AmazonCounterfactualClassification</td><td><span class="pill">Classification</span></td><td class="score">92.5%</td></tr></tbody></table></div>
     </section>
 
-    <footer class="footer"><span>Captured 2026-07-17T14:40:07+00:00</span><span><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json">Open raw summary JSON</a> · <a href="https://github.com/ravisankarg/mteb">View repository</a></span></footer>
+    <footer class="footer"><span>Captured 2026-07-17T14:44:37+00:00</span><span><a href="../results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json">Open raw summary JSON</a> · <a href="https://github.com/ravisankarg/mteb">View repository</a></span></footer>
   </main>
 </body>
 </html>

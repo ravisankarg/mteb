@@ -321,7 +321,7 @@ Scores below are the unweighted mean of each finite MTEB `main_score` available 
 
 | Condition | Verified setting | Scope | State |
 | :--- | :--- | :--- | :--- |
-| Today's local run | User-described as **full sequence length**; saved runtime config verifies {max_seq_text} | Same 99 selected text-only tasks | {status_label(snapshot)} |
+| Today's local run | **512-token capped evaluation**; saved runtime config verifies {max_seq_text} | Same 99 selected text-only tasks | {status_label(snapshot)} |
 | Next comparison | Same model and same task filter with `max_seq_length=512` | 43 Classification · 16 Clustering · 6 Reranking · 18 Retrieval · 16 STS | Planned |
 
 The saved `run_config.json` is the source of truth for the current run; this page does not label it as a 32,768-token full-context run unless that setting is present in the artifact.
@@ -436,13 +436,13 @@ def render_page(snapshot: dict[str, Any]) -> str:
         <p class="subtle">The page separates the requested comparison from the verified runtime evidence.</p>
         <div class="condition">
           <div class="condition-head"><span class="condition-title">Today · current snapshot</span><span class="badge {STATUS_CLASS}">{STATUS}</span></div>
-          <p>User-described as <b>full sequence length</b>; the saved configuration verifies <code>{SEQ}</code>. Same model and 99-task text-only filter.</p>
+          <p>This is a <b>512-token capped evaluation</b>; the saved configuration verifies <code>{SEQ}</code>. Same model and 99-task text-only filter.</p>
         </div>
         <div class="condition">
           <div class="condition-head"><span class="condition-title">Next · planned comparison</span><span class="badge partial">PLANNED</span></div>
           <p>Same Harrier 0.6B model and task filter with <code>max_seq_length=512</code>.</p>
         </div>
-        <p class="note">The artifact is the source of truth. This dashboard does not call the current run a 32,768-token full-context evaluation unless the saved config records that value.</p>
+        <p class="note">The artifact is the source of truth. This dashboard explicitly reports the verified 512-token cap and does not describe this run as full-context.</p>
       </div>
       <div class="panel">
         <h2>Mean score by family</h2>
