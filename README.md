@@ -26,9 +26,9 @@ Here is a visual comparison of various embedding models based on their benchmark
 <!-- HARrier-MTEB-RESULTS:START -->
 ## Harrier OSS v1 0.6B · local MTEB snapshot
 
-This section is a timestamped local snapshot for [`microsoft/harrier-oss-v1-0.6b`](https://huggingface.co/microsoft/harrier-oss-v1-0.6b) on `MTEB(Multilingual, v2)`. It keeps only text-modality tasks in Classification, Clustering, Reranking, Retrieval, and STS: **73/99** selected tasks were available when this update was captured. The snapshot is published even when the evaluator is incomplete.
+This section is a timestamped local snapshot for [`microsoft/harrier-oss-v1-0.6b`](https://huggingface.co/microsoft/harrier-oss-v1-0.6b) on `MTEB(Multilingual, v2)`. It keeps only text-modality tasks in Classification, Clustering, Reranking, Retrieval, and STS: **96/99** selected tasks were available when this update was captured. The snapshot is published even when the evaluator is incomplete.
 
-**Captured:** `2026-07-16T09:50:06+00:00` · **Status:** **Still running** · **Overall mean task main score:** **68.0%** · **Raw artifacts:** [`summary.json`](results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json)
+**Captured:** `2026-07-17T14:40:07+00:00` · **Status:** **Still running** · **Overall mean task main score:** **69.9%** · **Raw artifacts:** [`summary.json`](results/harrier-oss-v1-0.6b-mteb-multilingual-v2-text-selected/summary.json)
 
 ### Result table
 
@@ -36,11 +36,11 @@ Scores below are the unweighted mean of each finite MTEB `main_score` available 
 
 | Task family | Result files | Scored | Mean main score | Best task score |
 | :--- | :---: | :---: | :---: | :---: |
-| Classification | 43/43 | 33 | 74.4% | 98.9% |
-| Clustering | 16/16 | 15 | 54.1% | 93.9% |
-| Reranking | 0/6 | 0 | — | — |
-| Retrieval | 14/18 | 11 | 67.9% | 94.4% |
-| STS | 0/16 | 0 | — | — |
+| Classification | 43/43 | 43 | 73.4% | 98.9% |
+| Clustering | 16/16 | 16 | 53.9% | 93.9% |
+| Reranking | 5/6 | 5 | 73.9% | 84.7% |
+| Retrieval | 16/18 | 16 | 68.0% | 98.8% |
+| STS | 16/16 | 16 | 77.1% | 90.2% |
 
 ### Two test conditions
 
@@ -56,15 +56,15 @@ The saved `run_config.json` is the source of truth for the current run; this pag
 | Task | Family | Main score |
 | :--- | :--- | :---: |
 | `DBpediaClassification` | Classification | 98.9% |
+| `HagridRetrieval` | Retrieval | 98.8% |
 | `CyrillicTurkicLangClassification` | Classification | 98.7% |
 | `IndicLangClassification` | Classification | 98.5% |
+| `NepaliNewsClassification` | Classification | 95.8% |
 | `OdiaNewsClassification` | Classification | 95.4% |
+| `FinancialPhrasebankClassification` | Classification | 95.2% |
 | `LegalBenchCorporateLobbying` | Retrieval | 94.4% |
 | `WikiCitiesClustering` | Clustering | 93.9% |
 | `NordicLangClassification` | Classification | 93.6% |
-| `StackOverflowQA` | Retrieval | 93.3% |
-| `AmazonCounterfactualClassification` | Classification | 92.8% |
-| `SlovakMovieReviewSentimentClassification` | Classification | 92.1% |
 
-The evaluator was still active at capture time (PID(s): 552735).
+The evaluator was still active at capture time (PID(s): 2158819).
 <!-- HARrier-MTEB-RESULTS:END -->

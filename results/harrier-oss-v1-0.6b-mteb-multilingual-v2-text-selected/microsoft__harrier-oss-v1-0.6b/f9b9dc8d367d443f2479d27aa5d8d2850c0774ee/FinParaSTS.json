@@ -1,0 +1,47 @@
+{
+  "dataset_revision": "16d3834e2eb7f9faedbae0cf25df4b0962c97e71",
+  "task_name": "FinParaSTS",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "validation": [
+      {
+        "pearson": 0.253563,
+        "spearman": 0.247252,
+        "cosine_pearson": 0.253563,
+        "cosine_spearman": 0.247252,
+        "manhattan_pearson": 0.251801,
+        "manhattan_spearman": 0.25013,
+        "euclidean_pearson": 0.248178,
+        "euclidean_spearman": 0.247398,
+        "main_score": 0.247252,
+        "hf_subset": "default",
+        "languages": [
+          "fin-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ],
+    "test": [
+      {
+        "pearson": 0.260698,
+        "spearman": 0.229291,
+        "cosine_pearson": 0.260698,
+        "cosine_spearman": 0.229291,
+        "manhattan_pearson": 0.255715,
+        "manhattan_spearman": 0.232564,
+        "euclidean_pearson": 0.25238,
+        "euclidean_spearman": 0.229395,
+        "main_score": 0.229291,
+        "hf_subset": "default",
+        "languages": [
+          "fin-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 22.787299156188965,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

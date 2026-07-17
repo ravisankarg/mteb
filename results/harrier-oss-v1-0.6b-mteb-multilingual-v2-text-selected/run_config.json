@@ -11,6 +11,11 @@
   "modalities": [
     "text"
   ],
+  "excluded_tasks": [],
+  "last_tasks": [
+    "WikipediaRetrievalMultilingual",
+    "WebLINXCandidatesReranking"
+  ],
   "benchmark_task_count": 131,
   "task_count": 99,
   "tasks": [
@@ -88,9 +93,7 @@
     "BelebeleRetrieval",
     "MLQARetrieval",
     "StatcanDialogueDatasetRetrieval",
-    "WikipediaRetrievalMultilingual",
     "CovidRetrieval",
-    "WebLINXCandidatesReranking",
     "AlloprofReranking",
     "VoyageMMarcoReranking",
     "WikipediaRerankingMultilingual",
@@ -112,10 +115,12 @@
     "STS22.v2",
     "STSES",
     "STSB",
-    "MIRACLRetrievalHardNegatives"
+    "MIRACLRetrievalHardNegatives",
+    "WikipediaRetrievalMultilingual",
+    "WebLINXCandidatesReranking"
   ],
   "device": "cuda",
-  "batch_size": 1,
+  "batch_size": 64,
   "max_seq_length": 512,
   "overwrite": false,
   "mteb_version": "2.18.2",
@@ -128,7 +133,7 @@
     "cuda_version": "13.0",
     "device_index": 0,
     "device_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
-    "free_mib": 3651.9,
+    "free_mib": 3652.2,
     "total_mib": 3770.2
   },
   "cache_dir": "/home/ravi/codex/mteb/.cache",

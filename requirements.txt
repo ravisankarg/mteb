@@ -1,0 +1,11 @@
+# Verified against the local Harrier/MTEB environment on 2026-07-15.
+torch==2.12.1
+transformers==5.13.0
+sentence-transformers==5.6.0
+mteb==2.18.2
+datasets==5.0.0
+accelerate==1.14.0
+huggingface-hub==1.22.0
+safetensors==0.8.0
+numpy==2.2.6
+tqdm==4.68.4

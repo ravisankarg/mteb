@@ -1,0 +1,47 @@
+{
+  "dataset_revision": "75829b73cccb64bf86a9f098cbc780d37b786091",
+  "task_name": "GermanSTSBenchmark",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "validation": [
+      {
+        "pearson": 0.857608,
+        "spearman": 0.859193,
+        "cosine_pearson": 0.857608,
+        "cosine_spearman": 0.859193,
+        "manhattan_pearson": 0.859513,
+        "manhattan_spearman": 0.863908,
+        "euclidean_pearson": 0.855676,
+        "euclidean_spearman": 0.859313,
+        "main_score": 0.859193,
+        "hf_subset": "default",
+        "languages": [
+          "deu-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ],
+    "test": [
+      {
+        "pearson": 0.849447,
+        "spearman": 0.854534,
+        "cosine_pearson": 0.849447,
+        "cosine_spearman": 0.854534,
+        "manhattan_pearson": 0.843666,
+        "manhattan_spearman": 0.854188,
+        "euclidean_pearson": 0.844685,
+        "euclidean_spearman": 0.854606,
+        "main_score": 0.854534,
+        "hf_subset": "default",
+        "languages": [
+          "deu-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 29.47030282020569,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

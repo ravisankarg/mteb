@@ -1,0 +1,47 @@
+{
+  "dataset_revision": "e036defee8f190911de6fc825a944b928c8cda53",
+  "task_name": "STSB",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "validation": [
+      {
+        "pearson": 0.834349,
+        "spearman": 0.844086,
+        "cosine_pearson": 0.834349,
+        "cosine_spearman": 0.844086,
+        "manhattan_pearson": 0.845654,
+        "manhattan_spearman": 0.849277,
+        "euclidean_pearson": 0.841384,
+        "euclidean_spearman": 0.844029,
+        "main_score": 0.844086,
+        "hf_subset": "default",
+        "languages": [
+          "cmn-Hans"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ],
+    "test": [
+      {
+        "pearson": 0.821761,
+        "spearman": 0.827618,
+        "cosine_pearson": 0.821761,
+        "cosine_spearman": 0.827622,
+        "manhattan_pearson": 0.820485,
+        "manhattan_spearman": 0.829455,
+        "euclidean_pearson": 0.81943,
+        "euclidean_spearman": 0.827786,
+        "main_score": 0.827622,
+        "hf_subset": "default",
+        "languages": [
+          "cmn-Hans"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 22.767951488494873,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}

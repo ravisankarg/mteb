@@ -1,0 +1,29 @@
+{
+  "dataset_revision": "06d4ff0e5366136f3bdce1307b7d220674c45a13",
+  "task_name": "FaroeseSTS",
+  "mteb_version": "2.18.2",
+  "scores": {
+    "train": [
+      {
+        "pearson": 0.78329,
+        "spearman": 0.789675,
+        "cosine_pearson": 0.78329,
+        "cosine_spearman": 0.789675,
+        "manhattan_pearson": 0.787637,
+        "manhattan_spearman": 0.788143,
+        "euclidean_pearson": 0.78808,
+        "euclidean_spearman": 0.789477,
+        "main_score": 0.789675,
+        "hf_subset": "default",
+        "languages": [
+          "fao-Latn"
+        ],
+        "mteb_version": "2.18.2"
+      }
+    ]
+  },
+  "evaluation_time": 6.689874172210693,
+  "kg_co2_emissions": null,
+  "date": null,
+  "evaluation_phases": null
+}
